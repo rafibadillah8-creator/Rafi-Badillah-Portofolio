@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rafi Badillah – Calon Web Developer | Portofolio, Pekanbaru</title>
+<meta name="description" content="Portofolio Rafi Badillah, siswa SMKN 8 Pekanbaru dan calon web developer yang memadukan kreativitas dengan kode. Lihat proyek, keahlian, dan kontak.">
+<meta name="keywords" content="Rafi Badillah, portofolio, web developer, siswa SMKN 8 Pekanbaru, PHP, Laravel, Pekanbaru, Riau">
+<meta name="author" content="Rafi Badillah">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://rafibadillah8-creator.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Rafi Badillah – Calon Web Developer">
+<meta property="og:description" content="Siswa SMKN 8 Pekanbaru yang memadukan kreativitas dengan kode. Lihat proyek dan keahlian saya.">
+<meta property="og:url" content="https://rafibadillah8-creator.github.io/">
+<meta property="og:image" content="https://rafibadillah8-creator.github.io/og-image.jpg"><!-- [GANTI] unggah gambar 1200x630 -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rafi Badillah – Calon Web Developer">
+<meta name="twitter:description" content="Siswa SMKN 8 Pekanbaru yang memadukan kreativitas dengan kode.">
+<meta name="twitter:image" content="https://rafibadillah8-creator.github.io/og-image.jpg">
+<meta name="theme-color" content="#F8F9FB">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Instrument+Sans:wght@400..600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Rafi Badillah",
+  "url": "https://rafibadillah8-creator.github.io/",
+  "jobTitle": "Calon Web Developer",
+  "description": "Siswa SMKN 8 Pekanbaru dan calon web developer yang memadukan kreativitas dengan kode.",
+  "affiliation": { "@type": "EducationalOrganization", "name": "SMKN 8 Pekanbaru" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Pekanbaru", "addressRegion": "Riau", "addressCountry": "ID" },
+  "knowsAbout": ["HTML", "CSS", "JavaScript", "PHP", "Laravel", "Java"],
+  "sameAs": [
+    "https://github.com/rafibadillah8-creator",
+    "https://www.linkedin.com/in/rafi-badillah",
+    "https://www.instagram.com/rafibadillah/"
+  ]
+}
+</script>
+<style>
+:root{
+  /* putih -> abu -> gelap, dengan cahaya lembut */
+  --bg:#EEF0F3; --panel:rgba(255,255,255,.6); --wash:rgba(18,22,27,.06);
+  --ink:#12161B; --mute:#3F4953; --line:rgba(18,22,27,.16);
+  --accent:#3A4651; --on:#F4F6F8;
+  --serif:'Fraunces',Georgia,serif; --sans:'Instrument Sans',system-ui,sans-serif;
+  --pad:clamp(1.25rem,5vw,4rem);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:.22em;transition:color .2s,text-decoration-color .2s}
+a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--ink);color:var(--bg);padding:.5rem 1rem;z-index:20}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.1}
+.w{max-width:1160px;margin:0 auto;padding:0 var(--pad)}
+/* navbar melayang: kaca gelap dengan cahaya */
+header.top{position:fixed;top:.9rem;left:0;right:0;z-index:10;display:flex;justify-content:center;padding:0 .75rem;pointer-events:none}
+.bar{pointer-events:auto;position:relative;display:flex;align-items:center;gap:.35rem;max-width:100%;padding:.4rem;border-radius:999px;background:rgba(16,20,26,.74);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);border:1px solid rgba(255,255,255,.16);box-shadow:0 12px 32px -12px rgba(0,0,0,.55),0 0 44px -14px rgba(255,255,255,.35),inset 0 1px 0 rgba(255,255,255,.12);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+header.top.hide .bar{transform:translateY(-160%)}
+.brand{flex:none;display:grid;place-items:center;width:2.5rem;height:2.5rem;border-radius:50%;background:#F2F4F6;color:#0E1217;font-family:var(--serif);font-weight:500;font-size:1.05rem;letter-spacing:-.02em;text-decoration:none;box-shadow:0 0 18px rgba(255,255,255,.35);transition:box-shadow .3s,transform .3s}
+.brand:hover{color:#0E1217;box-shadow:0 0 28px rgba(255,255,255,.7);transform:rotate(-10deg)}
+#navwrap{position:relative;min-width:0;overflow-x:auto;scrollbar-width:none}
+#navwrap::-webkit-scrollbar{display:none}
+#nav{list-style:none;display:flex;gap:.1rem}
+#nav a{position:relative;z-index:1;display:block;text-decoration:none;color:#A9B1BA;font-size:.92rem;padding:.55rem 1rem;border-radius:999px;white-space:nowrap;transition:color .25s}
+#nav a:hover,#nav a.on{color:#fff}
+#pill{position:absolute;z-index:0;top:0;left:0;height:100%;border-radius:999px;background:rgba(255,255,255,.14);box-shadow:0 0 20px rgba(255,255,255,.16),inset 0 0 0 1px rgba(255,255,255,.14);opacity:0;transition:transform .45s cubic-bezier(.2,.7,.2,1),width .45s cubic-bezier(.2,.7,.2,1),opacity .25s}
+.navcta{flex:none;margin-left:.15rem;padding:.55rem 1.15rem;border-radius:999px;background:#F2F4F6;color:#0E1217;text-decoration:none;font-size:.92rem;font-weight:500;transition:box-shadow .3s}
+.navcta:hover{color:#0E1217;box-shadow:0 0 24px rgba(255,255,255,.6)}
+.prog{position:absolute;left:1.5rem;right:1.5rem;bottom:0;height:2px;border-radius:2px;overflow:hidden;pointer-events:none}
+.prog b{display:block;height:100%;background:#fff;box-shadow:0 0 10px #fff;transform-origin:left;transform:scaleX(var(--p,0))}
+/* zona warna */
+.z-d,footer{--bg:#0D1014;--panel:rgba(255,255,255,.05);--wash:rgba(255,255,255,.07);--ink:#EEF1F4;--mute:#A4ADB7;--line:rgba(255,255,255,.14);--accent:#CFE3F1;--on:#0B0E12;color:var(--ink)}
+#tentang{background:linear-gradient(180deg,#EEF0F3,#E0E4E8)}
+#pengalaman{background:linear-gradient(180deg,#E0E4E8,#B8BFC6)}
+#proyek{position:relative;border-top:0;background:radial-gradient(55% 28% at 50% 0%,rgba(255,255,255,.17),transparent 70%),linear-gradient(180deg,#2B3139,#161A1F)}
+#proyek::before{content:"";position:absolute;left:8%;right:8%;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.9),transparent);box-shadow:0 0 36px 10px rgba(255,255,255,.22)}
+#keahlian{background:radial-gradient(45% 35% at 85% 8%,rgba(207,227,241,.11),transparent 70%),linear-gradient(180deg,#161A1F,#0E1115)}
+#hobi{border:0;background:radial-gradient(40% 55% at 15% 50%,rgba(255,255,255,.09),transparent 70%),radial-gradient(30% 40% at 90% 80%,rgba(207,227,241,.09),transparent 70%),linear-gradient(180deg,#0E1115,#0A0C10)}
+#kontak{background:radial-gradient(60% 45% at 50% 100%,rgba(207,227,241,.18),transparent 70%),linear-gradient(180deg,#0A0C10,#06080B)}
+footer{background:#06080B}
+/* cahaya halus di zona gelap */
+.z-d .sg>h2{text-shadow:0 0 22px rgba(207,227,241,.45)}
+.z-d .row:hover h3,.z-d .sk span:hover{text-shadow:0 0 22px rgba(207,227,241,.6)}
+.z-d .row::before{box-shadow:inset 0 0 44px rgba(255,255,255,.04)}
+.z-d .mail{text-shadow:0 0 38px rgba(255,255,255,.3)}
+.z-d .btn{border-color:rgba(255,255,255,.4)}
+.z-d .btn:hover,.z-d .btn.fill{box-shadow:0 0 28px rgba(255,255,255,.3)}
+.z-d input:focus,.z-d textarea:focus{box-shadow:0 1px 0 var(--accent),0 10px 26px -14px var(--accent)}
+/* hero */
+#beranda{min-height:100vh;display:flex;align-items:center;padding:7rem 0 4rem;background:radial-gradient(42% 48% at 80% 22%,#fff 0%,rgba(255,255,255,0) 72%),radial-gradient(38% 45% at 8% 95%,rgba(140,150,162,.32),transparent 70%),linear-gradient(180deg,#F8F9FB,#EEF0F3)}
+h1{font-size:clamp(4.2rem,17vw,13.5rem);letter-spacing:-.035em;line-height:.88;font-variation-settings:"wght" var(--w,300),"opsz" 144;transition:font-variation-settings .18s ease-out;margin-left:-.04em}
+h1 span{display:block;padding:0 .12em .08em 0;background:linear-gradient(180deg,#12161B 15%,#4A5560 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+h1 span+span{font-style:italic;background-image:linear-gradient(180deg,#5A6570 10%,#98A1AB 100%);padding-left:.55em}
+.hero-meta{display:grid;grid-template-columns:1fr auto;gap:1.5rem 3rem;align-items:end;margin-top:3rem}
+.role{color:var(--mute);font-size:1rem}
+.tagline{font-family:var(--serif);font-size:clamp(1.4rem,2.6vw,2rem);font-weight:300;line-height:1.3;margin-top:.4rem;max-width:24ch}
+.cta{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{display:inline-block;padding:.8rem 1.5rem;border:1px solid var(--ink);border-radius:999px;text-decoration:none;font-weight:500;font-size:.96rem;cursor:pointer;background:none;color:var(--ink);font-family:inherit;transition:background .25s,color .25s,border-color .25s}
+.btn:hover{background:var(--ink);color:var(--on)}
+.btn.fill{background:var(--ink);border-color:var(--ink);color:var(--on)}
+.btn.fill:hover{background:var(--ink);border-color:var(--ink);box-shadow:0 0 30px rgba(18,22,27,.3)}
+.hint{margin-top:1.25rem;font-size:.85rem;color:var(--mute)}
+/* section = judul di kiri, isi di kanan */
+section.s{padding:clamp(4rem,9vw,7.5rem) 0;border-top:1px solid var(--line)}
+.sg{display:grid;grid-template-columns:190px minmax(0,1fr);gap:2rem 3rem}
+.sg>h2{font-size:1.5rem;font-style:italic;font-weight:300;color:var(--accent);position:sticky;top:6rem;align-self:start}
+/* tentang */
+.lead{font-family:var(--serif);font-weight:300;font-size:clamp(1.6rem,3.4vw,2.7rem);line-height:1.25;letter-spacing:-.01em;max-width:24em}
+.lead+p{margin-top:1.5rem;max-width:56ch;color:var(--mute)}
+.fact{display:flex;gap:.6rem 2rem;flex-wrap:wrap;margin-top:2rem;font-size:.95rem;color:var(--mute)}
+/* timeline */
+.tl{list-style:none}
+.tl li{display:grid;grid-template-columns:9rem 1fr;gap:1.5rem;padding:1.5rem 0;border-top:1px solid var(--line)}
+.tl li:first-child{border-top:0;padding-top:0}
+.tl time{color:var(--accent);font-weight:500;font-size:.95rem}
+.tl h3{font-size:1.5rem;font-weight:400}
+.tl .org{color:var(--mute);margin:.1rem 0 .4rem}
+/* proyek: daftar tipografi, bukan kartu */
+.proj article{border-top:1px solid var(--line)}
+.proj article:last-child{border-bottom:1px solid var(--line)}
+.row{position:relative;display:grid;grid-template-columns:1.25fr 1fr;gap:.5rem 2.5rem;padding:1.6rem .5rem;text-decoration:none;color:inherit;overflow:hidden;isolation:isolate}
+.row::before{content:"";position:absolute;inset:0;background:var(--wash);transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.2,.7,.2,1);z-index:-1}
+.row:hover::before,.row:focus-visible::before{transform:none}
+.row h3{font-size:clamp(1.8rem,3.6vw,2.9rem);transition:font-variation-settings .35s,color .3s;font-variation-settings:"wght" 300}
+.row:hover h3{font-variation-settings:"wght" 600;color:var(--accent)}
+.row p{color:var(--mute);max-width:44ch}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:.2rem 1rem;font-size:.88rem;color:var(--accent);margin-top:.6rem}
+.row .go{grid-column:1;font-size:.9rem;font-weight:500}
+/* keahlian: tebal huruf = tingkat penguasaan */
+.sk-note{color:var(--mute);font-size:.9rem;margin-bottom:2rem}
+.sk{display:grid;grid-template-columns:8rem 1fr;gap:.5rem 1.5rem;padding:1.1rem 0;border-top:1px solid var(--line);align-items:baseline}
+.sk h3{font-family:var(--sans);font-size:.92rem;font-weight:500;color:var(--mute)}
+.sk p{font-family:var(--serif);font-size:clamp(1.5rem,2.8vw,2.1rem);line-height:1.35}
+.sk span{margin-right:1.3rem;display:inline-block;transition:color .25s}
+.sk span:hover{color:var(--accent)}
+/* hobi */
+.hobi{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem 2.5rem}
+.hobi>div:nth-child(2){margin-top:3.5rem}.hobi>div:nth-child(3){margin-top:1.5rem}
+.hobi h3{font-style:italic;font-size:1.7rem;margin-bottom:.5rem}
+.hobi p{color:var(--mute)}
+.embed{margin-top:1.1rem;border:1px dashed var(--line);border-radius:10px;padding:.9rem;font-size:.85rem;color:var(--mute)}
+.embed iframe{width:100%;border:0;min-height:152px;border-radius:8px}
+/* kontak */
+.mail{display:inline-block;font-family:var(--serif);font-weight:300;font-size:clamp(1.5rem,4.2vw,3.2rem);line-height:1.1;letter-spacing:-.015em;margin-bottom:1.75rem;word-break:break-all}
+.cl{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem 1.75rem;margin-bottom:3rem}
+form{display:grid;gap:1.2rem;max-width:560px}
+label{font-size:.9rem;color:var(--mute);display:grid;gap:.2rem}
+input,textarea{font:inherit;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--ink);padding:.5rem 0;border-radius:0;resize:vertical}
+input:focus,textarea:focus{outline:0;border-color:var(--accent);box-shadow:0 1px 0 var(--accent)}
+form .btn{justify-self:start}
+.note{font-size:.9rem;color:var(--accent);min-height:1.4em}
+footer{border-top:1px solid var(--line);padding:2rem 0 2.5rem;color:var(--mute);font-size:.9rem}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+footer div{display:flex;gap:1.25rem}
+/* reveal halus */
+.js .rv{opacity:0;transform:translateY(8px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@media(max-width:860px){
+  .sg{grid-template-columns:1fr}.sg>h2{position:static}
+  .hobi{grid-template-columns:1fr}.hobi>div{margin-top:0!important}
+  .row{grid-template-columns:1fr}
+  .hero-meta{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  .tl li,.sk{grid-template-columns:1fr;gap:.2rem}
+  .navcta{display:none}
+  #nav a{padding:.55rem .8rem}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#konten">Lewati ke konten</a>
+<header class="top" id="top">
+  <div class="bar">
+    <a class="brand" href="#beranda" id="brand" aria-label="Kembali ke beranda"></a>
+    <nav aria-label="Navigasi utama" id="navwrap"><div id="pill" aria-hidden="true"></div><ul id="nav"></ul></nav>
+    <a class="navcta" href="#kontak">Hubungi</a>
+    <span class="prog" aria-hidden="true"><b></b></span>
+  </div>
+</header>
+
+<main id="konten">
+  <section id="beranda" aria-labelledby="h1">
+    <div class="w">
+      <h1 id="h1"></h1>
+      <div class="hero-meta">
+        <div>
+          <p class="role" id="role"></p>
+          <p class="tagline" id="tagline"></p>
+        </div>
+        <div class="cta">
+          <a class="btn fill" href="#proyek">Lihat proyek</a>
+          <a class="btn" href="#kontak">Hubungi saya</a>
+        </div>
+      </div>
+      <p class="hint" id="hint"></p>
+    </div>
+  </section>
+
+  <section id="tentang" class="s rv" aria-labelledby="t-tentang"><div class="w sg">
+    <h2 id="t-tentang">Tentang</h2>
+    <div><div id="about"></div><div class="fact" id="fact"></div></div>
+  </div></section>
+
+  <section id="pengalaman" class="s rv" aria-labelledby="t-peng"><div class="w sg">
+    <h2 id="t-peng">Pengalaman &amp; pendidikan</h2>
+    <ol class="tl" id="tl"></ol>
+  </div></section>
+
+  <section id="proyek" class="s rv z-d" aria-labelledby="t-proyek"><div class="w sg">
+    <h2 id="t-proyek">Proyek</h2>
+    <div class="proj" id="proj"></div>
+  </div></section>
+
+  <section id="keahlian" class="s rv z-d" aria-labelledby="t-skill"><div class="w sg">
+    <h2 id="t-skill">Skill &amp; keahlian</h2>
+    <div><p class="sk-note">Makin tebal hurufnya, makin saya kuasai.</p><div id="skills"></div></div>
+  </div></section>
+
+  <section id="hobi" class="s rv z-d" aria-labelledby="t-hobi"><div class="w sg">
+    <h2 id="t-hobi">Hobi &amp; aktivitas</h2>
+    <div class="hobi" id="hobi-list"></div>
+  </div></section>
+
+  <section id="kontak" class="s rv z-d" aria-labelledby="t-kontak"><div class="w sg">
+    <h2 id="t-kontak">Kontak</h2>
+    <div>
+      <a class="mail" id="mail"></a>
+      <ul class="cl" id="kontak-list"></ul>
+      <form id="form" novalidate>
+        <label>Nama<input name="nama" autocomplete="name" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required></label>
+        <label>Pesan<textarea name="pesan" rows="4" required></textarea></label>
+        <button class="btn fill" type="submit">Kirim pesan</button>
+        <p class="note" id="note" role="status"></p>
+      </form>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="w">
+  <span id="copy"></span>
+  <div id="foot-soc"></div>
+</div></footer>
+
+<script>
+/* ============================================================
+   DATA PRIBADI – ganti isi di bawah ini. Teks dalam [KURUNG SIKU]
+   adalah placeholder. Kosongkan "embed" jika tidak dipakai.
+   Skill: angka 0–100 menentukan ketebalan huruf (tingkat penguasaan).
+   ============================================================ */
+const DATA = {
+  nama: "Rafi Badillah",
+  namaDepan: "Rafi", namaBelakang: "Badillah",
+  peran: "Siswa SMKN 8 Pekanbaru · Calon Web Developer",
+  tagline: "Memadukan kreativitas dengan kode.",
+  tentang: [
+    "Saya Rafi, siswa SMKN 8 Pekanbaru yang sedang belajar membangun web dan suka mengubah ide menjadi halaman yang bisa dipakai orang.",
+    "[TULIS 1–2 KALIMAT TAMBAHAN: apa yang sedang kamu pelajari, apa yang kamu cari (magang, kolaborasi, dll).]"
+  ],
+  fakta: ["Pekanbaru, Riau", "[JURUSAN, mis. PPLG]", "[STATUS: terbuka untuk magang]"],
+  pengalaman: [
+    { tahun: "[TAHUN] – sekarang", posisi: "Siswa", org: "SMKN 8 Pekanbaru", desk: "[JURUSAN]. Belajar pemrograman web dan mengerjakan proyek sekolah." },
+    { tahun: "[TAHUN]", posisi: "[PENGALAMAN 2]", org: "[INSTITUSI / PERUSAHAAN]", desk: "[DESKRIPSI SINGKAT]" }
+  ],
+  proyek: [
+    { judul: "Ruang Pustaka", desk: "Situs ebook dengan halaman profil, tema hijau gelap, dan mode gelap.", tek: ["Laravel", "Blade", "CSS"], url: "https://github.com/rafibadillah8-creator/Ruang-Pustaka" },
+    { judul: "Marketplace UMKM Sekolah", desk: "Marketplace produk UMKM sekolah dengan kategori produk dan tampilan beranda khusus.", tek: ["PHP", "MySQL", "HTML/CSS"], url: "[TAUTAN PROYEK 2]" },
+    { judul: "Modhost Java Bridge", desk: "[PERJELAS DESKRIPSI] Proyek Java untuk menjembatani Java Edition ke Bedrock.", tek: ["Java"], url: "https://github.com/rafibadillah8-creator/Modhost-Java-Bridge-bedrock-api" }
+  ],
+  skill: [
+    { kat: "Tampilan", item: [["HTML", 85], ["CSS", 80], ["JavaScript", 50]] },
+    { kat: "Server", item: [["PHP", 65], ["Laravel", 45], ["MySQL", 55]] },
+    { kat: "Lainnya", item: [["Java", 40], ["Git & GitHub", 60]] }
+  ],
+  hobi: [
+    { judul: "[HOBI 1, mis. Musik]", desk: "[DESKRIPSI SINGKAT]", embed: "" /* tempel URL embed, mis. https://open.spotify.com/embed/playlist/ID */ },
+    { judul: "[HOBI 2, mis. Membaca]", desk: "[DESKRIPSI SINGKAT]", embed: "" },
+    { judul: "[HOBI 3, mis. Fotografi]", desk: "[DESKRIPSI SINGKAT]", embed: "" }
+  ],
+  kontak: {
+    email: "[EMAIL-KAMU@contoh.com]",
+    linkedin: "https://www.linkedin.com/in/rafi-badillah",
+    github: "https://github.com/rafibadillah8-creator",
+    instagram: "https://www.instagram.com/rafibadillah/"
+  }
+};
+/* ============================================================ */
+
+const $ = id => document.getElementById(id);
+const el = (tag, attrs = {}, kids = []) => {
+  const e = document.createElement(tag);
+  for (const k in attrs) k === "text" ? e.textContent = attrs[k] : e.setAttribute(k, attrs[k]);
+  [].concat(kids).forEach(c => e.append(c));
+  return e;
+};
+const isPlaceholder = s => /^\[.*\]$/.test(s || "");
+const K = DATA.kontak;
+document.documentElement.classList.add("js");
+
+// Beranda
+$("brand").textContent = DATA.nama.split(" ").map(w => w[0]).join("").slice(0, 2).toUpperCase();
+$("h1").append(el("span", { text: DATA.namaDepan }), el("span", { text: DATA.namaBelakang }));
+$("role").textContent = DATA.peran;
+$("tagline").textContent = DATA.tagline;
+const touch = matchMedia("(hover:none)").matches;
+$("hint").textContent = touch ? "Gulir halaman, huruf namaku ikut berubah." : "Gerakkan kursor, huruf namaku ikut berubah.";
+
+// Navigasi
+[["tentang","Tentang"],["pengalaman","Pengalaman"],["proyek","Proyek"],["keahlian","Keahlian"],["hobi","Hobi"]]
+  .forEach(([id, t]) => $("nav").append(el("li", {}, el("a", { href: "#" + id, text: t }))));
+
+// Tentang
+$("about").append(el("p", { class: "lead", text: DATA.tentang[0] }));
+DATA.tentang.slice(1).forEach(p => $("about").append(el("p", { text: p })));
+DATA.fakta.forEach(f => $("fact").append(el("span", { text: f })));
+
+// Pengalaman
+DATA.pengalaman.forEach(x => $("tl").append(el("li", {}, [
+  el("time", { text: x.tahun }),
+  el("div", {}, [el("h3", { text: x.posisi }), el("p", { class: "org", text: x.org }), el("p", { text: x.desk })])
+])));
+
+// Proyek
+DATA.proyek.forEach(p => {
+  const live = !isPlaceholder(p.url);
+  const row = el(live ? "a" : "div", live ? { class: "row", href: p.url, target: "_blank", rel: "noopener" } : { class: "row" }, [
+    el("h3", { text: p.judul }),
+    el("div", {}, [el("p", { text: p.desk }), el("ul", { class: "tags" }, p.tek.map(t => el("li", { text: t })))]),
+    el("span", { class: "go", text: live ? "Lihat kode ↗" : p.url })
+  ]);
+  $("proj").append(el("article", {}, row));
+});
+
+// Skill: ketebalan huruf = tingkat
+DATA.skill.forEach(g => $("skills").append(el("div", { class: "sk" }, [
+  el("h3", { text: g.kat }),
+  el("p", {}, g.item.map(([n, v]) => el("span", { text: n, style: `font-variation-settings:"wght" ${Math.round(200 + v * 6)}` })))
+])));
+
+// Hobi
+DATA.hobi.forEach(h => {
+  const box = el("div", {}, [el("h3", { text: h.judul }), el("p", { text: h.desk })]);
+  box.append(h.embed
+    ? el("div", { class: "embed" }, el("iframe", { src: h.embed, title: "Pemutar " + h.judul, loading: "lazy", allow: "encrypted-media" }))
+    : el("div", { class: "embed", text: "Tempat embed Spotify/YouTube (opsional)" }));
+  $("hobi-list").append(box);
+});
+
+// Kontak & footer
+$("mail").textContent = K.email; $("mail").href = "mailto:" + K.email;
+[["LinkedIn", K.linkedin], ["GitHub", K.github], ["Instagram", K.instagram]].forEach(([n, u]) => {
+  $("kontak-list").append(el("li", {}, el("a", { href: u, target: "_blank", rel: "noopener me", text: n })));
+  $("foot-soc").append(el("a", { href: u, target: "_blank", rel: "noopener me", text: n }));
+});
+$("copy").textContent = `© ${new Date().getFullYear()} ${DATA.nama}. Hak cipta dilindungi.`;
+
+// Form: membuka aplikasi email (tanpa server)
+$("form").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = e.target, note = $("note");
+  if (!f.nama.value.trim() || !f.checkValidity() || !f.pesan.value.trim()) { note.textContent = "Lengkapi nama, email yang valid, dan pesan."; return; }
+  const body = encodeURIComponent(`${f.pesan.value}\n\n— ${f.nama.value} (${f.email.value})`);
+  location.href = `mailto:${K.email}?subject=${encodeURIComponent("Pesan dari portofolio")}&body=${body}`;
+  note.textContent = "Aplikasi email Anda akan terbuka untuk mengirim pesan.";
+});
+
+// Nama di hero: ketebalan huruf mengikuti kursor (atau gulir di layar sentuh)
+const h1 = $("h1"), hero = $("beranda");
+const setW = w => h1.style.setProperty("--w", Math.round(w));
+const still = matchMedia("(prefers-reduced-motion:reduce)").matches;
+setW(300);
+if (!still) {
+  if (touch) {
+    addEventListener("scroll", () => setW(200 + Math.min(scrollY / innerHeight, 1) * 600), { passive: true });
+  } else {
+    hero.addEventListener("pointermove", e => {
+      const r = hero.getBoundingClientRect();
+      setW(150 + Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * 700);
+    });
+    hero.addEventListener("pointerleave", () => setW(300));
+  }
+}
+
+// Reveal halus + menu aktif
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add("in"); io.unobserve(x.target); } }), { threshold: .1 });
+document.querySelectorAll(".rv").forEach(s => io.observe(s));
+const links = [...document.querySelectorAll("#nav a")];
+const navw = $("navwrap"), pill = $("pill");
+const cur = () => links.find(a => a.classList.contains("on"));
+function place(a) {
+  if (!a) { pill.style.opacity = 0; return; }
+  const r = a.getBoundingClientRect(), n = navw.getBoundingClientRect();
+  pill.style.width = r.width + "px";
+  pill.style.transform = `translateX(${r.left - n.left + navw.scrollLeft}px)`;
+  pill.style.opacity = 1;
+}
+links.forEach(a => { a.addEventListener("mouseenter", () => place(a)); a.addEventListener("focus", () => place(a)); });
+$("nav").addEventListener("mouseleave", () => place(cur()));
+addEventListener("resize", () => place(cur()));
+const spy = new IntersectionObserver(es => es.forEach(x => {
+  if (!x.isIntersecting) return;
+  links.forEach(a => a.classList.toggle("on", a.hash === "#" + x.target.id));
+  const a = cur(); place(a);
+  if (a) navw.scrollTo({ left: a.offsetLeft - (navw.clientWidth - a.offsetWidth) / 2, behavior: "smooth" });
+}), { rootMargin: "-40% 0px -55% 0px" });
+document.querySelectorAll("main section").forEach(s => spy.observe(s));
+
+// Navbar: indikator progres gulir + sembunyi saat gulir turun, muncul lagi saat naik
+const topbar = $("top"), bar = document.querySelector(".bar");
+let lastY = 0;
+addEventListener("scroll", () => {
+  const y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
+  bar.style.setProperty("--p", max > 0 ? y / max : 0);
+  topbar.classList.toggle("hide", y > lastY && y > 500 && !topbar.contains(document.activeElement));
+  lastY = y;
+}, { passive: true });
+</script>
+</body>
+</html>
