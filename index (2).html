@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rafi Badillah – Calon Web Developer | Portofolio, Pekanbaru</title>
+<meta name="description" content="Portofolio Rafi Badillah, siswa SMKN 8 Pekanbaru dan calon web developer yang memadukan kreativitas dengan kode. Lihat proyek, keahlian, dan kontak.">
+<meta name="keywords" content="Rafi Badillah, portofolio, web developer, siswa SMKN 8 Pekanbaru, PHP, Laravel, Pekanbaru, Riau">
+<meta name="author" content="Rafi Badillah">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://rafibadillah8-creator.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Rafi Badillah – Calon Web Developer">
+<meta property="og:description" content="Siswa SMKN 8 Pekanbaru yang memadukan kreativitas dengan kode. Lihat proyek dan keahlian saya.">
+<meta property="og:url" content="https://rafibadillah8-creator.github.io/">
+<meta property="og:image" content="https://rafibadillah8-creator.github.io/og-image.jpg"><!-- [GANTI] unggah gambar 1200x630 -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rafi Badillah – Calon Web Developer">
+<meta name="twitter:description" content="Siswa SMKN 8 Pekanbaru yang memadukan kreativitas dengan kode.">
+<meta name="twitter:image" content="https://rafibadillah8-creator.github.io/og-image.jpg">
+<meta name="theme-color" content="#F8F9FB">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Instrument+Sans:wght@400..600&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Rafi Badillah",
+  "url": "https://rafibadillah8-creator.github.io/",
+  "jobTitle": "Calon Web Developer",
+  "description": "Siswa SMKN 8 Pekanbaru dan calon web developer yang memadukan kreativitas dengan kode.",
+  "affiliation": { "@type": "EducationalOrganization", "name": "SMKN 8 Pekanbaru" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Pekanbaru", "addressRegion": "Riau", "addressCountry": "ID" },
+  "knowsAbout": ["HTML", "CSS", "JavaScript", "PHP", "Laravel", "Java"],
+  "sameAs": [
+    "https://github.com/rafibadillah8-creator",
+    "https://www.linkedin.com/in/rafi-badillah",
+    "https://www.instagram.com/rafibadillah/"
+  ]
+}
+</script>
+<style>
+:root{
+  /* putih -> abu -> gelap, dengan cahaya lembut */
+  --bg:#EEF0F3; --panel:rgba(255,255,255,.6); --wash:rgba(18,22,27,.06);
+  --ink:#12161B; --mute:#3F4953; --line:rgba(18,22,27,.16);
+  --accent:#3A4651; --on:#F4F6F8;
+  --serif:'Fraunces',Georgia,serif; --sans:'Instrument Sans',system-ui,sans-serif;
+  --pad:clamp(1.25rem,5vw,4rem);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:.22em;transition:color .2s,text-decoration-color .2s}
+a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--ink);color:var(--bg);padding:.5rem 1rem;z-index:20}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.1}
+.w{max-width:1160px;margin:0 auto;padding:0 var(--pad)}
+/* intro monogram */
+#intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:#050505;animation:introOut .7s ease 4.7s forwards}
+#intro svg{width:min(92vw,800px);height:auto}
+@keyframes introOut{to{opacity:0;visibility:hidden}}
+html.lock{overflow:hidden}
+.rb{font-family:'Bodoni Moda','Didot',Georgia,serif;font-size:210px;font-weight:400;font-variation-settings:"opsz" 96;fill:#FFFAFA;letter-spacing:-.015em;transform-box:fill-box;transform-origin:center;opacity:0;animation:rbR 5.4s cubic-bezier(.16,1,.3,1) forwards}
+.rb-b{animation-name:rbB}
+.rb-halo{transform-origin:400px 240px;opacity:0;animation:rbHalo 5.4s ease-in-out forwards}
+.rb-line{transform-origin:400px 338px;opacity:0;animation:rbLine 5.4s cubic-bezier(.16,1,.3,1) forwards}
+@keyframes rbR{0%{opacity:0;transform:scale(.86);filter:blur(20px)}24%{opacity:1;transform:scale(1);filter:blur(0)}46%{opacity:1;transform:scale(1);filter:blur(0) brightness(1.1)}65%{opacity:1;transform:scale(1);filter:blur(0)}88%,100%{opacity:0;transform:scale(1.07);filter:blur(16px)}}
+@keyframes rbB{0%,3.3%{opacity:0;transform:scale(.86);filter:blur(20px)}27%{opacity:1;transform:scale(1);filter:blur(0)}48%{opacity:1;transform:scale(1);filter:blur(0) brightness(1.1)}67%{opacity:1;transform:scale(1);filter:blur(0)}90%,100%{opacity:0;transform:scale(1.07);filter:blur(16px)}}
+@keyframes rbHalo{0%{opacity:0;transform:scale(.84)}26%{opacity:1;transform:scale(1)}48%{opacity:1;transform:scale(1.06)}65%{opacity:.92;transform:scale(1)}90%,100%{opacity:0;transform:scale(.88)}}
+@keyframes rbLine{0%,6%{opacity:0;transform:scaleX(0)}26%{opacity:.72;transform:scaleX(1)}64%{opacity:.72;transform:scaleX(1)}82%,100%{opacity:0;transform:scaleX(0)}}
+@media(prefers-reduced-motion:reduce){#intro{display:none}}
+/* kontak: daftar tautan sosial */
+.kl{font-family:var(--serif);font-weight:300;font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.3;max-width:24em;margin-bottom:2rem}
+.soc{list-style:none;max-width:640px}
+.soc li{border-top:1px solid var(--line)}
+.soc li:last-child{border-bottom:1px solid var(--line)}
+.sl{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:1.25rem;padding:1.15rem .25rem;text-decoration:none;color:var(--ink);transition:padding .3s}
+.sl .ic{width:2.9rem;height:2.9rem;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);transition:box-shadow .3s,border-color .3s,background .3s}
+button.sl{width:100%;background:none;border:0;border-radius:0;font:inherit;text-align:left;cursor:pointer}
+.sl svg{width:1.3rem;height:1.3rem}
+.sl .nm{display:grid;font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.1;transition:text-shadow .3s}
+.sl small{font:400 .85rem var(--sans);color:var(--mute);margin-top:.25rem}
+.sl .ar{font-size:.85rem;color:var(--mute);transition:transform .3s,color .3s}
+.sl:hover{padding-left:.8rem;color:var(--ink)}
+.sl:hover .ic{border-color:var(--accent);background:rgba(255,255,255,.07);box-shadow:0 0 24px rgba(207,227,241,.45)}
+.sl:hover .nm{text-shadow:0 0 28px rgba(207,227,241,.5)}
+.sl:hover .ar{transform:translate(3px,-3px);color:var(--accent)}
+/* navbar melayang: kaca gelap dengan cahaya */
+header.top{position:fixed;top:.9rem;left:0;right:0;z-index:10;display:flex;justify-content:center;padding:0 .75rem;pointer-events:none}
+.bar{pointer-events:auto;position:relative;display:flex;align-items:center;gap:.35rem;max-width:100%;padding:.4rem;border-radius:999px;background:rgba(16,20,26,.74);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);border:1px solid rgba(255,255,255,.16);box-shadow:0 12px 32px -12px rgba(0,0,0,.55),0 0 44px -14px rgba(255,255,255,.35),inset 0 1px 0 rgba(255,255,255,.12);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+header.top.hide .bar{transform:translateY(-160%)}
+.brand{flex:none;display:grid;place-items:center;width:2.5rem;height:2.5rem;border-radius:50%;background:#F2F4F6;color:#0E1217;font-family:var(--serif);font-weight:500;font-size:1.05rem;letter-spacing:-.02em;text-decoration:none;box-shadow:0 0 18px rgba(255,255,255,.35);transition:box-shadow .3s,transform .3s}
+.brand:hover{color:#0E1217;box-shadow:0 0 28px rgba(255,255,255,.7);transform:rotate(-10deg)}
+#navwrap{position:relative;min-width:0;overflow-x:auto;scrollbar-width:none}
+#navwrap::-webkit-scrollbar{display:none}
+#nav{list-style:none;display:flex;gap:.1rem}
+#nav a{position:relative;z-index:1;display:block;text-decoration:none;color:#A9B1BA;font-size:.92rem;padding:.55rem 1rem;border-radius:999px;white-space:nowrap;transition:color .25s}
+#nav a:hover,#nav a.on{color:#fff}
+#pill{position:absolute;z-index:0;top:0;left:0;height:100%;border-radius:999px;background:rgba(255,255,255,.14);box-shadow:0 0 20px rgba(255,255,255,.16),inset 0 0 0 1px rgba(255,255,255,.14);opacity:0;transition:transform .45s cubic-bezier(.2,.7,.2,1),width .45s cubic-bezier(.2,.7,.2,1),opacity .25s}
+.navcta{flex:none;margin-left:.15rem;padding:.55rem 1.15rem;border-radius:999px;background:#F2F4F6;color:#0E1217;text-decoration:none;font-size:.92rem;font-weight:500;transition:box-shadow .3s}
+.navcta:hover{color:#0E1217;box-shadow:0 0 24px rgba(255,255,255,.6)}
+.prog{position:absolute;left:1.5rem;right:1.5rem;bottom:0;height:2px;border-radius:2px;overflow:hidden;pointer-events:none}
+.prog b{display:block;height:100%;background:#fff;box-shadow:0 0 10px #fff;transform-origin:left;transform:scaleX(var(--p,0))}
+/* zona warna */
+.z-d,footer{--bg:#0D1014;--panel:rgba(255,255,255,.05);--wash:rgba(255,255,255,.07);--ink:#EEF1F4;--mute:#A4ADB7;--line:rgba(255,255,255,.14);--accent:#CFE3F1;--on:#0B0E12;color:var(--ink)}
+#tentang{background:linear-gradient(180deg,#EEF0F3,#E0E4E8)}
+#pengalaman{background:linear-gradient(180deg,#E0E4E8,#B8BFC6)}
+#proyek{position:relative;border-top:0;background:radial-gradient(55% 28% at 50% 0%,rgba(255,255,255,.17),transparent 70%),linear-gradient(180deg,#2B3139,#161A1F)}
+#proyek::before{content:"";position:absolute;left:8%;right:8%;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.9),transparent);box-shadow:0 0 36px 10px rgba(255,255,255,.22)}
+#keahlian{background:radial-gradient(45% 35% at 85% 8%,rgba(207,227,241,.11),transparent 70%),linear-gradient(180deg,#161A1F,#0E1115)}
+#hobi{border:0;background:radial-gradient(40% 55% at 15% 50%,rgba(255,255,255,.09),transparent 70%),radial-gradient(30% 40% at 90% 80%,rgba(207,227,241,.09),transparent 70%),linear-gradient(180deg,#0E1115,#0A0C10)}
+#kontak{background:radial-gradient(60% 45% at 50% 100%,rgba(207,227,241,.18),transparent 70%),linear-gradient(180deg,#0A0C10,#06080B)}
+footer{background:#06080B}
+/* cahaya halus di zona gelap */
+.z-d .sg>h2{text-shadow:0 0 22px rgba(207,227,241,.45)}
+.z-d .row:hover h3,.z-d .sk span:hover{text-shadow:0 0 22px rgba(207,227,241,.6)}
+.z-d .row::before{box-shadow:inset 0 0 44px rgba(255,255,255,.04)}
+.z-d .btn{border-color:rgba(255,255,255,.4)}
+.z-d .btn:hover,.z-d .btn.fill{box-shadow:0 0 28px rgba(255,255,255,.3)}
+/* seni sumi-e: ringan, fade sekali jalan, tanpa filter/blur */
+#beranda{position:relative;overflow:hidden}
+#beranda .w{position:relative;z-index:1}
+.art{position:absolute;inset:0;z-index:0;pointer-events:none}
+.art svg{position:absolute;right:-4%;bottom:0;width:min(74vw,960px);height:auto;opacity:.42;-webkit-mask-image:radial-gradient(closest-side at 55% 55%,#000 55%,transparent 100%);mask-image:radial-gradient(closest-side at 55% 55%,#000 55%,transparent 100%)}
+.art .L{opacity:0;animation:inkIn 1.6s ease-out calc(var(--d) + .2s) forwards}
+@keyframes inkIn{to{opacity:1}}
+html.lock .art .L,.art.off .L{animation-play-state:paused}
+@media(max-width:860px){.art svg{width:150vw;right:-45%;opacity:.28}}
+@media(prefers-reduced-motion:reduce){.art .L{opacity:1;animation:none}}
+/* hero */
+#beranda{min-height:100vh;display:flex;align-items:center;padding:7rem 0 4rem;background:radial-gradient(42% 48% at 80% 22%,#fff 0%,rgba(255,255,255,0) 72%),radial-gradient(38% 45% at 8% 95%,rgba(140,150,162,.32),transparent 70%),linear-gradient(180deg,#F8F9FB,#EEF0F3)}
+h1{font-size:clamp(4.2rem,17vw,13.5rem);letter-spacing:-.035em;line-height:.88;font-variation-settings:"wght" var(--w,300),"opsz" 144;transition:font-variation-settings .18s ease-out;margin-left:-.04em}
+h1 span{display:block;padding:0 .12em .08em 0;background:linear-gradient(180deg,#12161B 15%,#4A5560 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+h1 span+span{font-style:italic;background-image:linear-gradient(180deg,#5A6570 10%,#98A1AB 100%);padding-left:.55em}
+.hero-meta{display:grid;grid-template-columns:1fr auto;gap:1.5rem 3rem;align-items:end;margin-top:3rem}
+.role{color:var(--mute);font-size:1rem}
+.tagline{font-family:var(--serif);font-size:clamp(1.4rem,2.6vw,2rem);font-weight:300;line-height:1.3;margin-top:.4rem;max-width:24ch}
+.cta{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{display:inline-block;padding:.8rem 1.5rem;border:1px solid var(--ink);border-radius:999px;text-decoration:none;font-weight:500;font-size:.96rem;cursor:pointer;background:none;color:var(--ink);font-family:inherit;transition:background .25s,color .25s,border-color .25s}
+.btn:hover{background:var(--ink);color:var(--on)}
+.btn.fill{background:var(--ink);border-color:var(--ink);color:var(--on)}
+.btn.fill:hover{background:var(--ink);border-color:var(--ink);box-shadow:0 0 30px rgba(18,22,27,.3)}
+.hint{margin-top:1.25rem;font-size:.85rem;color:var(--mute)}
+/* section = judul di kiri, isi di kanan */
+section.s{padding:clamp(4rem,9vw,7.5rem) 0;border-top:1px solid var(--line)}
+.sg{display:grid;grid-template-columns:190px minmax(0,1fr);gap:2rem 3rem}
+.sg>h2{font-size:1.5rem;font-style:italic;font-weight:300;color:var(--accent);position:sticky;top:6rem;align-self:start}
+/* tentang */
+.lead{font-family:var(--serif);font-weight:300;font-size:clamp(1.6rem,3.4vw,2.7rem);line-height:1.25;letter-spacing:-.01em;max-width:24em}
+.lead+p{margin-top:1.5rem;max-width:56ch;color:var(--mute)}
+.fact{display:flex;gap:.6rem 2rem;flex-wrap:wrap;margin-top:2rem;font-size:.95rem;color:var(--mute)}
+/* timeline */
+.tl{list-style:none}
+.tl li{display:grid;grid-template-columns:9rem 1fr;gap:1.5rem;padding:1.5rem 0;border-top:1px solid var(--line)}
+.tl li:first-child{border-top:0;padding-top:0}
+.tl time{color:var(--accent);font-weight:500;font-size:.95rem}
+.tl h3{font-size:1.5rem;font-weight:400}
+.tl .org{color:var(--mute);margin:.1rem 0 .4rem}
+/* proyek: daftar tipografi, bukan kartu */
+.proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
+.proj article{display:flex}
+.row{position:relative;display:flex;flex-direction:column;gap:.6rem;width:100%;padding:1rem;border:1px solid var(--line);border-radius:16px;text-decoration:none;color:inherit;overflow:hidden;isolation:isolate;transition:border-color .3s,box-shadow .3s}
+.row::before{content:"";position:absolute;inset:0;background:var(--wash);opacity:0;transition:opacity .35s;z-index:-1}
+.row:hover::before,.row:focus-visible::before{opacity:1}
+a.row:hover{border-color:var(--accent);box-shadow:0 0 28px rgba(207,227,241,.14)}
+.row>div{flex:1}
+.row h3{font-size:clamp(1.4rem,2vw,1.8rem);transition:font-variation-settings .35s,color .3s;font-variation-settings:"wght" 300}
+.row:hover h3{font-variation-settings:"wght" 600;color:var(--accent)}
+.row p{color:var(--mute);font-size:.95rem;line-height:1.55}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:.2rem .8rem;font-size:.85rem;color:var(--accent);margin-top:.6rem}
+.shot{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line);background:var(--wash);display:block;margin-bottom:.3rem}
+.shot.ph{display:grid;place-items:center;text-align:center;padding:.75rem;font-size:.8rem;color:var(--mute);border-style:dashed}
+.row .go{font-size:.9rem;font-weight:500;margin-top:.2rem}
+/* keahlian: tebal huruf = tingkat penguasaan */
+.sk-note{color:var(--mute);font-size:.9rem;margin-bottom:2rem}
+.sk{display:grid;grid-template-columns:8rem 1fr;gap:.5rem 1.5rem;padding:1.1rem 0;border-top:1px solid var(--line);align-items:baseline}
+.sk h3{font-family:var(--sans);font-size:.92rem;font-weight:500;color:var(--mute)}
+.sk p{font-family:var(--serif);font-size:clamp(1.5rem,2.8vw,2.1rem);line-height:1.35}
+.sk span{margin-right:1.3rem;display:inline-block;transition:color .25s}
+.sk span:hover{color:var(--accent)}
+/* hobi */
+.hobi{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem 2.5rem}
+.hobi>div:nth-child(2){margin-top:3.5rem}.hobi>div:nth-child(3){margin-top:1.5rem}
+.hobi h3{font-style:italic;font-size:1.7rem;margin-bottom:.5rem}
+.hobi p{color:var(--mute)}
+.embed{margin-top:1.1rem;border:1px dashed var(--line);border-radius:10px;padding:.9rem;font-size:.85rem;color:var(--mute)}
+.embed iframe{width:100%;border:0;min-height:152px;border-radius:8px}
+/* musik: lagu YouTube, dimuat saat diklik */
+.mus{margin-top:clamp(3rem,6vw,5rem)}
+.mus>h3{font-style:italic;font-size:1.7rem;margin-bottom:.4rem}
+.mus-note{color:var(--mute);font-size:.9rem;margin-bottom:1.5rem}
+.mus-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;margin-bottom:1.25rem}
+.mus-head .mus-note{margin:0}
+.mus-nav{display:flex;gap:.5rem;flex:none}
+.mus-nav button{width:2.6rem;height:2.6rem;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);font-size:1.1rem;cursor:pointer;transition:border-color .3s,box-shadow .3s}
+.mus-nav button:hover{border-color:var(--accent);box-shadow:0 0 20px rgba(207,227,241,.3)}
+@media(hover:none){.mus-nav{display:none}}
+.mus-grid{display:flex;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;padding:.4rem 0 .8rem}
+.mus-grid::-webkit-scrollbar{display:none}
+.trk{flex:0 0 clamp(220px,62vw,280px);scroll-snap-align:start}
+.cv{position:relative;aspect-ratio:1/1;border-radius:14px;overflow:hidden;background:#000;border:1px solid var(--line);transition:box-shadow .3s,border-color .3s}
+.trk:hover .cv,.trk.on .cv{border-color:var(--accent);box-shadow:0 0 28px rgba(207,227,241,.25)}
+.cover{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:none;cursor:pointer;color:#fff}
+.cover img{width:100%;height:100%;object-fit:cover;opacity:.75;transition:opacity .3s,transform .5s}
+.cover:hover img,.cover:focus-visible img{opacity:1;transform:scale(1.04)}
+.pl{position:absolute;left:50%;top:50%;width:3.4rem;height:3.4rem;margin:-1.7rem 0 0 -1.7rem;border-radius:50%;display:grid;place-items:center;background:rgba(13,16,20,.6);border:1px solid rgba(255,255,255,.4);box-shadow:0 0 24px rgba(255,255,255,.25)}
+.pl svg{width:1.4rem;height:1.4rem;margin-left:2px}
+.cv iframe{position:absolute;left:0;top:50%;width:100%;height:auto;aspect-ratio:16/9;transform:translateY(-50%);border:0}
+.cv-ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:1rem;font-size:.85rem;color:var(--mute);border:1px dashed var(--line);border-radius:12px}
+.ti{display:flex;gap:.8rem;margin-top:.8rem;align-items:baseline}
+.no{font-size:.8rem;color:var(--accent)}
+.ti h4{font-family:var(--serif);font-weight:400;font-size:1.25rem;line-height:1.2}
+.ti p{color:var(--mute);font-size:.9rem}
+@media(max-width:860px){.mus-grid{margin-right:calc(var(--pad)*-1);padding-right:var(--pad)}}
+/* kontak */
+footer{border-top:1px solid var(--line);padding:2rem 0 2.5rem;color:var(--mute);font-size:.9rem}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+footer div{display:flex;gap:1.25rem}
+/* reveal halus */
+.js .rv{opacity:0;transform:translateY(8px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@media(max-width:860px){
+  .sg{grid-template-columns:1fr}.sg>h2{position:static}
+  .hobi{grid-template-columns:1fr}.hobi>div{margin-top:0!important}
+  .proj{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:1rem;scrollbar-width:none;overscroll-behavior-x:contain;margin-right:calc(var(--pad)*-1);padding:.2rem var(--pad) .8rem 0}
+  .proj::-webkit-scrollbar{display:none}
+  .proj article{flex:0 0 min(78vw,320px);scroll-snap-align:start}
+  .hero-meta{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  .tl li,.sk{grid-template-columns:1fr;gap:.2rem}
+  .navcta{display:none}
+  #nav a{padding:.55rem .8rem}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div id="intro" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" focusable="false">
+  <defs>
+    <radialGradient id="snow-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFAFA" stop-opacity="0.28"/>
+      <stop offset="40%" stop-color="#E2EEFF" stop-opacity="0.126"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFAFA" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFAFA" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FFFAFA" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="radiant-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="42" result="blurWide"/>
+      <feFlood flood-color="#DCEAFF" flood-opacity="0.45" result="tintWide"/>
+      <feComposite in="tintWide" in2="blurWide" operator="in" result="glowWide"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="18" result="blurMid"/>
+      <feFlood flood-color="#FFFAFA" flood-opacity="0.72" result="tintMid"/>
+      <feComposite in="tintMid" in2="blurMid" operator="in" result="glowMid"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="blurTight"/>
+      <feFlood flood-color="#FFFFFF" flood-opacity="0.92" result="tintTight"/>
+      <feComposite in="tintTight" in2="blurTight" operator="in" result="glowTight"/>
+      <feMerge><feMergeNode in="glowWide"/><feMergeNode in="glowMid"/><feMergeNode in="glowTight"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="#050505"/>
+  <ellipse class="rb-halo" cx="400" cy="240" rx="230" ry="170" fill="url(#snow-halo)"/>
+  <g filter="url(#radiant-glow)">
+    <text class="rb rb-r" x="406" y="302" text-anchor="end">R</text>
+    <text class="rb rb-b" x="398" y="302" text-anchor="start">B</text>
+  </g>
+  <rect class="rb-line" x="300" y="338" width="200" height="1.2" fill="url(#line-grad)"/>
+</svg>
+</div>
+<script>
+/* Intro tampil sekali per sesi (tab). Ubah ke localStorage jika ingin sekali saja selamanya. Klik / Esc / Enter untuk lewati. */
+(function () {
+  var i = document.getElementById("intro"), h = document.documentElement;
+  try {
+    if (matchMedia("(prefers-reduced-motion:reduce)").matches || sessionStorage.getItem("rb-intro")) { i.remove(); return; }
+    sessionStorage.setItem("rb-intro", "1");
+  } catch (e) {}
+  h.classList.add("lock");
+  var done = false;
+  function end(fast) {
+    if (done) return; done = true;
+    if (fast) { i.style.animation = "introOut .3s ease forwards"; setTimeout(clean, 320); } else clean();
+  }
+  function clean() { h.classList.remove("lock"); i.remove(); }
+  i.addEventListener("click", function () { end(true); });
+  addEventListener("keydown", function (e) { if (e.key === "Escape" || e.key === "Enter") end(true); });
+  setTimeout(function () { end(false); }, 5400);
+})();
+</script>
+<a class="skip" href="#konten">Lewati ke konten</a>
+<header class="top" id="top">
+  <div class="bar">
+    <a class="brand" href="#beranda" id="brand" aria-label="Kembali ke beranda"></a>
+    <nav aria-label="Navigasi utama" id="navwrap"><div id="pill" aria-hidden="true"></div><ul id="nav"></ul></nav>
+    <a class="navcta" href="#kontak">Hubungi</a>
+    <span class="prog" aria-hidden="true"><b></b></span>
+  </div>
+</header>
+
+<main id="konten">
+  <section id="beranda" aria-labelledby="h1">
+<div class="art" id="art" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" focusable="false">
+  <defs><radialGradient id="mist"><stop offset="0" stop-color="#EAE8DF" stop-opacity=".8"/><stop offset="1" stop-color="#EAE8DF" stop-opacity="0"/></radialGradient><radialGradient id="mist2"><stop offset="0" stop-color="#464E52" stop-opacity=".4"/><stop offset="1" stop-color="#464E52" stop-opacity="0"/></radialGradient>
+    <linearGradient id="distant-ink" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#767D7F" stop-opacity="0.82" />
+      <stop offset="58%" stop-color="#B0B5B4" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#ECEAE1" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="peak-tall-ink" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E2325" />
+      <stop offset="38%" stop-color="#484F52" />
+      <stop offset="76%" stop-color="#9CA1A0" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#E8E6DC" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="peak-front-ink" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14181A" />
+      <stop offset="50%" stop-color="#2D3336" />
+      <stop offset="85%" stop-color="#7D8384" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#E6E4DA" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="cliff-dark-ink" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111416" />
+      <stop offset="65%" stop-color="#1B2022" />
+      <stop offset="100%" stop-color="#2D3336" />
+    </linearGradient>
+    <radialGradient id="sun-vermilion" cx="45%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#EF5B32" />
+      <stop offset="65%" stop-color="#D83B1E" />
+      <stop offset="100%" stop-color="#B72B14" />
+    </radialGradient>
+    <linearGradient id="water-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E6E4DA" />
+      <stop offset="45%" stop-color="#D1D3CE" />
+      <stop offset="100%" stop-color="#8B9192" />
+    </linearGradient>
+  </defs>
+  <g>
+    <g class="L" style="--d:0s">
+      <path d="M295,245 Q365,195 415,142 Q455,152 518,228 L550,390 L260,390 Z" fill="url(#distant-ink)" />
+      <path d="M312,238 Q365,205 415,148 Q425,180 412,218 Q360,218 312,238 Z" fill="#5A6163" opacity="0.32" />
+      <path d="M715,245 Q762,215 795,202 Q830,218 865,265 L865,420 L690,420 Z" fill="url(#distant-ink)" opacity="0.65" />
+    </g>
+    <g class="L" style="--d:0.35s">
+      <rect x="200" y="518" width="630" height="202" fill="url(#water-grad)" opacity="0.72" />
+      <g stroke="#394042" stroke-linecap="round" opacity="0.55">
+        <line x1="485" y1="532" x2="725" y2="532" stroke-width="1.6" />
+        <line x1="440" y1="546" x2="745" y2="546" stroke-width="1.3" />
+        <line x1="335" y1="564" x2="680" y2="564" stroke-width="1.4" />
+        <line x1="585" y1="576" x2="655" y2="576" stroke-width="2" />
+        <line x1="255" y1="596" x2="505" y2="596" stroke-width="1.7" />
+        <line x1="295" y1="628" x2="625" y2="628" stroke-width="1.2" />
+        <line x1="355" y1="674" x2="795" y2="674" stroke-width="1.8" />
+        <line x1="265" y1="692" x2="835" y2="692" stroke-width="2" />
+        <line x1="315" y1="708" x2="765" y2="708" stroke-width="1.4" />
+      </g>
+      <g fill="#5C6264" opacity="0.22">
+        <rect x="330" y="596" width="8" height="45" />
+        <rect x="355" y="596" width="5" height="62" />
+        <rect x="640" y="640" width="9" height="58" />
+        <rect x="705" y="640" width="12" height="72" />
+        <rect x="752" y="640" width="7" height="66" />
+      </g>
+    </g>
+    <g class="L" style="--d:0.7s">
+      <path d="M270,468 L302,382 L322,330 L340,330 L358,392 L374,368 L392,418 L430,490 L255,495 Z" fill="url(#peak-tall-ink)" />
+      <path d="M368,480 L388,286 L406,274 L428,318 L446,296 L474,225 L490,222 L508,195 L532,265 L525,490 Z" fill="url(#peak-tall-ink)" />
+      <path d="M476,498 L512,248 L538,136 L565,74 L592,102 L624,185 L680,340 L768,472 L465,510 Z" fill="url(#peak-tall-ink)" />
+      <path d="M565,74 L542,154 L528,255 L555,235 L580,148 Z" fill="#181C1E" opacity="0.65" />
+      <path d="M492,515 L535,342 L578,266 L618,186 L648,148 L674,172 L718,285 L778,468 L722,508 L502,520 Z" fill="url(#peak-front-ink)" />
+      <path d="M648,148 L615,248 L565,375 L515,495 L568,465 L615,355 L645,255 Z" fill="#101315" opacity="0.58" />
+      <path d="M640,295 L612,385 L595,468 L632,425 L655,345 Z" fill="#1C2022" opacity="0.48" />
+      <path d="M565,518 L618,494 L658,452 L674,458 L692,475 L732,512 L552,522 Z" fill="#23282A" />
+      <g fill="#14181A">
+        <polygon points="565,68 559,82 571,82" />
+        <polygon points="554,84 548,96 560,96" />
+        <polygon points="577,86 571,98 583,98" />
+        <polygon points="648,142 642,155 654,155" />
+        <polygon points="660,152 654,164 666,164" />
+        <polygon points="635,156 629,168 641,168" />
+      </g>
+    </g>
+    <ellipse cx="475" cy="488" rx="185" ry="38" fill="url(#mist)" />
+    <g class="L" style="--d:1.2s">
+      <circle cx="452" cy="452" r="22" fill="url(#sun-vermilion)" />
+      <circle cx="447" cy="447" r="15" fill="#F06943" opacity="0.22" />
+    </g>
+    <g class="L" style="--d:1.0s">
+      <path d="M0,478 L28,425 L55,442 L88,376 L108,346 L128,382 L152,356 L176,396 L218,448 L286,492 L378,505 L445,518 L485,536 L552,548 L335,556 L340,572 L382,566 L416,584 L496,598 L242,606 L312,642 L346,625 L376,658 L412,652 L438,670 L488,676 L262,684 L285,720 L0,720 Z" fill="url(#cliff-dark-ink)" />
+      <path d="M98,375 L154,395 L220,472 L152,492 L95,435 Z" fill="#2F3538" opacity="0.52" />
+      <g fill="#C93318" opacity="0.88">
+        <path d="M42,462 Q68,438 98,448 Q128,424 162,438 Q195,448 214,475 Q172,482 135,470 Q88,484 42,462 Z" />
+        <path d="M225,456 Q252,436 278,452 Q302,465 322,484 Q282,490 245,478 Z" />
+        <path d="M352,498 Q372,475 390,492 Q408,502 424,522 Q390,524 358,514 Z" />
+      </g>
+      <g fill="#E34B26" opacity="0.72">
+        <circle cx="118" cy="442" r="7" />
+        <circle cx="136" cy="446" r="8" />
+        <circle cx="155" cy="452" r="6" />
+        <circle cx="256" cy="458" r="7" />
+        <circle cx="274" cy="466" r="6" />
+        <circle cx="378" cy="498" r="6" />
+      </g>
+    </g>
+    <g class="L" style="--d:1.3s">
+      <path
+        d="M148,402 C164,370 156,342 134,320 C112,298 118,266 150,248 C178,232 184,205 166,184"
+        fill="none"
+        stroke="#15181A"
+        stroke-width="6.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <g>
+        <path
+          d="M142,326 C168,314 198,312 222,320 M135,280 C112,272 88,274 72,282 M162,226 C188,214 218,216 238,224"
+          fill="none"
+          stroke="#15181A"
+          stroke-width="5"
+          stroke-linecap="round"
+        />
+        <g fill="#191D1F">
+          <path d="M120,196 Q175,164 235,192 Q180,202 120,196 Z" />
+          <path d="M58,224 Q112,196 168,218 Q115,232 58,224 Z" />
+          <path d="M168,232 Q220,208 265,234 Q218,244 168,232 Z" />
+          <path d="M62,250 Q105,234 148,252 Q105,260 62,250 Z" />
+          <path d="M164,270 Q228,242 278,278 Q218,284 164,270 Z" />
+          <path d="M54,296 Q94,268 128,292 Q90,302 54,296 Z" />
+          <path d="M188,312 Q242,290 282,318 Q232,322 188,312 Z" />
+          <path d="M198,342 Q248,322 288,354 Q242,354 198,342 Z" />
+        </g>
+      </g>
+    </g>
+    <g class="L" style="--d:1.6s">
+      <g>
+        <path d="M842,332 C840,305 832,288 815,274" fill="none" stroke="#181C1E" stroke-width="4" stroke-linecap="round" />
+        <path d="M775,274 Q822,250 865,272 Q822,280 775,274 Z" fill="#181C1E" />
+        <path d="M792,292 Q825,278 852,294 Q820,300 792,292 Z" fill="#23282A" />
+      </g>
+      <path d="M960,54 L922,102 L908,144 L886,142 L866,184 L860,248 L842,324 L818,378 L802,424 L786,472 L755,505 L732,516 L718,572 L696,558 L674,588 L646,626 L615,612 L592,626 L568,615 L532,638 L462,646 L740,685 L595,720 L960,720 Z" fill="url(#cliff-dark-ink)" />
+      <ellipse cx="890" cy="645" rx="140" ry="70" fill="url(#mist2)" />
+    </g>
+    <g class="L" style="--d:1.9s">
+      <path d="M0,0 L256,0 Q235,34 190,42 Q155,75 102,72 Q65,112 0,122 Z" fill="#14181A" />
+      <g>
+        <line x1="38" y1="78" x2="38" y2="184" stroke="#2C3234" stroke-width="0.9" opacity="0.65" />
+        <line x1="60" y1="68" x2="60" y2="146" stroke="#2C3234" stroke-width="0.9" opacity="0.65" />
+        <g fill="#DF4724">
+          <circle cx="38" cy="118" r="2.2" />
+          <circle cx="38" cy="134" r="2.4" />
+          <circle cx="38" cy="150" r="2.2" />
+          <circle cx="38" cy="166" r="2" />
+          <circle cx="38" cy="182" r="2.2" />
+        </g>
+      </g>
+      <g>
+        <line x1="130" y1="36" x2="130" y2="152" stroke="#2C3234" stroke-width="0.9" opacity="0.65" />
+        <g fill="#DF4724">
+          <circle cx="130" cy="76" r="2.2" />
+          <circle cx="130" cy="94" r="2.5" />
+          <circle cx="130" cy="112" r="2.2" />
+          <circle cx="130" cy="128" r="2" />
+          <circle cx="130" cy="144" r="2.2" />
+        </g>
+      </g>
+    </g>
+    <g class="L" style="--d:2.2s" fill="none" stroke="#222628" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <g>
+        <path d="M120,210 Q125,204 129,209 Q133,204 138,209" />
+        <path d="M150,224 Q154,219 157,223 Q160,219 164,223" />
+        <path d="M104,232 Q108,228 110,231 Q113,228 116,231" />
+      </g>
+      <g>
+        <path d="M620,145 Q624,140 627,144 Q630,140 634,144" />
+        <path d="M644,162 Q648,158 650,161 Q653,158 656,161" />
+      </g>
+    </g>
+  </g>
+</svg>
+</div>
+    <div class="w">
+      <h1 id="h1"></h1>
+      <div class="hero-meta">
+        <div>
+          <p class="role" id="role"></p>
+          <p class="tagline" id="tagline"></p>
+        </div>
+        <div class="cta">
+          <a class="btn fill" href="#proyek">Lihat proyek</a>
+          <a class="btn" href="#kontak">Hubungi saya</a>
+        </div>
+      </div>
+      <p class="hint" id="hint"></p>
+    </div>
+  </section>
+
+  <section id="tentang" class="s rv" aria-labelledby="t-tentang"><div class="w sg">
+    <h2 id="t-tentang">Tentang</h2>
+    <div><div id="about"></div><div class="fact" id="fact"></div></div>
+  </div></section>
+
+  <section id="pengalaman" class="s rv" aria-labelledby="t-peng"><div class="w sg">
+    <h2 id="t-peng">Pengalaman &amp; pendidikan</h2>
+    <ol class="tl" id="tl"></ol>
+  </div></section>
+
+  <section id="proyek" class="s rv z-d" aria-labelledby="t-proyek"><div class="w sg">
+    <h2 id="t-proyek">Proyek</h2>
+    <div class="proj" id="proj"></div>
+  </div></section>
+
+  <section id="keahlian" class="s rv z-d" aria-labelledby="t-skill"><div class="w sg">
+    <h2 id="t-skill">Skill &amp; keahlian</h2>
+    <div><p class="sk-note">Makin tebal hurufnya, makin saya kuasai.</p><div id="skills"></div></div>
+  </div></section>
+
+  <section id="hobi" class="s rv z-d" aria-labelledby="t-hobi"><div class="w sg">
+    <h2 id="t-hobi">Hobi &amp; aktivitas</h2>
+    <div><div class="hobi" id="hobi-list"></div><div class="mus" id="musik"></div></div>
+  </div></section>
+
+  <section id="kontak" class="s rv z-d" aria-labelledby="t-kontak"><div class="w sg">
+    <h2 id="t-kontak">Kontak</h2>
+    <div>
+      <p class="kl">Ingin berkolaborasi atau sekadar menyapa? Temui saya di sini.</p>
+      <ul class="soc" id="kontak-list"></ul>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="w">
+  <span id="copy"></span>
+  <div id="foot-soc"></div>
+</div></footer>
+
+<script>
+/* ============================================================
+   DATA PRIBADI – ganti isi di bawah ini. Teks dalam [KURUNG SIKU]
+   adalah placeholder. Kosongkan "embed" jika tidak dipakai.
+   Skill: angka 0–100 menentukan ketebalan huruf (tingkat penguasaan).
+   ============================================================ */
+const DATA = {
+  nama: "Rafi Badillah",
+  namaDepan: "Rafi", namaBelakang: "Badillah",
+  peran: "Siswa SMKN 8 Pekanbaru · Calon Web Developer",
+  tagline: "Memadukan kreativitas dengan kode.",
+  tentang: [
+    "Saya Rafi, siswa SMKN 8 Pekanbaru yang sedang belajar membangun web dan suka mengubah ide menjadi halaman yang bisa dipakai orang.",
+    "[TULIS 1–2 KALIMAT TAMBAHAN: apa yang sedang kamu pelajari, apa yang kamu cari (magang, kolaborasi, dll).]"
+  ],
+  fakta: ["Pekanbaru, Riau", "[JURUSAN, mis. PPLG]", "[STATUS: terbuka untuk magang]"],
+  pengalaman: [
+    { tahun: "[TAHUN] – sekarang", posisi: "Siswa", org: "SMKN 8 Pekanbaru", desk: "[JURUSAN]. Belajar pemrograman web dan mengerjakan proyek sekolah." },
+    { tahun: "[TAHUN]", posisi: "[PENGALAMAN 2]", org: "[INSTITUSI / PERUSAHAAN]", desk: "[DESKRIPSI SINGKAT]" }
+  ],
+  proyek: [
+    { judul: "Ruang Pustaka", desk: "Situs ebook dengan halaman profil, tema hijau gelap, dan mode gelap.", tek: ["Laravel", "Blade", "CSS"], gambar: "img/ruang-pustaka.webp", url: "https://github.com/rafibadillah8-creator/Ruang-Pustaka" },
+    { judul: "Marketplace UMKM Sekolah", desk: "Marketplace produk UMKM sekolah dengan kategori produk dan tampilan beranda khusus.", tek: ["PHP", "MySQL", "HTML/CSS"], gambar: "img/marketplace-umkm.webp", url: "[TAUTAN PROYEK 2]" },
+    { judul: "Modhost Java Bridge", desk: "[PERJELAS DESKRIPSI] Proyek Java untuk menjembatani Java Edition ke Bedrock.", tek: ["Java"], gambar: "img/modhost-bridge.webp", url: "https://github.com/rafibadillah8-creator/Modhost-Java-Bridge-bedrock-api" }
+  ],
+  skill: [
+    { kat: "Tampilan", item: [["HTML", 85], ["CSS", 80], ["JavaScript", 50]] },
+    { kat: "Server", item: [["PHP", 65], ["Laravel", 45], ["MySQL", 55]] },
+    { kat: "Lainnya", item: [["Java", 40], ["Git & GitHub", 60]] }
+  ],
+  hobi: [
+    { judul: "[HOBI 1, mis. Musik]", desk: "[DESKRIPSI SINGKAT]", embed: "" /* tempel URL embed, mis. https://open.spotify.com/embed/playlist/ID */ },
+    { judul: "[HOBI 2, mis. Membaca]", desk: "[DESKRIPSI SINGKAT]", embed: "" },
+    { judul: "[HOBI 3, mis. Fotografi]", desk: "[DESKRIPSI SINGKAT]", embed: "" }
+  ],
+  musik: [
+    { judul: "love.", artis: "wave to earth", yt: "https://youtu.be/Q49pnA4jsp8" },
+    { judul: "Alexandra", artis: "Reality Club", yt: "https://youtu.be/nxMokRj0bl8" },
+    { judul: "No One Noticed (Extended English)", artis: "The Marías", yt: "https://youtu.be/s5XDsHedgBQ" }
+  ],
+  kontak: {
+    linkedin: "https://www.linkedin.com/in/rafi-badillah",
+    github: "https://github.com/rafibadillah8-creator",
+    instagram: "https://www.instagram.com/rafibadillah/",
+    discord: "rapeli2971"
+  }
+};
+/* ============================================================ */
+
+const $ = id => document.getElementById(id);
+const el = (tag, attrs = {}, kids = []) => {
+  const e = document.createElement(tag);
+  for (const k in attrs) k === "text" ? e.textContent = attrs[k] : e.setAttribute(k, attrs[k]);
+  [].concat(kids).forEach(c => e.append(c));
+  return e;
+};
+const isPlaceholder = s => /^\[.*\]$/.test(s || "");
+const K = DATA.kontak;
+document.documentElement.classList.add("js");
+
+// Beranda
+$("brand").textContent = DATA.nama.split(" ").map(w => w[0]).join("").slice(0, 2).toUpperCase();
+$("h1").append(el("span", { text: DATA.namaDepan }), el("span", { text: DATA.namaBelakang }));
+$("role").textContent = DATA.peran;
+$("tagline").textContent = DATA.tagline;
+const touch = matchMedia("(hover:none)").matches;
+$("hint").textContent = touch ? "Gulir halaman, huruf namaku ikut berubah." : "Gerakkan kursor, huruf namaku ikut berubah.";
+
+// Navigasi
+[["tentang","Tentang"],["pengalaman","Pengalaman"],["proyek","Proyek"],["keahlian","Keahlian"],["hobi","Hobi"]]
+  .forEach(([id, t]) => $("nav").append(el("li", {}, el("a", { href: "#" + id, text: t }))));
+
+// Tentang
+$("about").append(el("p", { class: "lead", text: DATA.tentang[0] }));
+DATA.tentang.slice(1).forEach(p => $("about").append(el("p", { text: p })));
+DATA.fakta.forEach(f => $("fact").append(el("span", { text: f })));
+
+// Pengalaman
+DATA.pengalaman.forEach(x => $("tl").append(el("li", {}, [
+  el("time", { text: x.tahun }),
+  el("div", {}, [el("h3", { text: x.posisi }), el("p", { class: "org", text: x.org }), el("p", { text: x.desk })])
+])));
+
+// Proyek
+DATA.proyek.forEach(p => {
+  const live = !isPlaceholder(p.url);
+  const ph = () => el("div", { class: "shot ph", text: "Foto proyek (taruh di folder img)" });
+  let shot = ph();
+  if (p.gambar) {
+    shot = el("img", { class: "shot", src: p.gambar, alt: "Tampilan proyek " + p.judul, loading: "lazy", decoding: "async", width: "800", height: "500" });
+    shot.addEventListener("error", () => shot.replaceWith(ph()), { once: true });
+  }
+  const row = el(live ? "a" : "div", live ? { class: "row", href: p.url, target: "_blank", rel: "noopener" } : { class: "row" }, [
+    shot,
+    el("h3", { text: p.judul }),
+    el("div", {}, [el("p", { text: p.desk }), el("ul", { class: "tags" }, p.tek.map(t => el("li", { text: t })))]),
+    el("span", { class: "go", text: live ? "Lihat kode ↗" : p.url })
+  ]);
+  $("proj").append(el("article", {}, row));
+});
+
+// Skill: ketebalan huruf = tingkat
+DATA.skill.forEach(g => $("skills").append(el("div", { class: "sk" }, [
+  el("h3", { text: g.kat }),
+  el("p", {}, g.item.map(([n, v]) => el("span", { text: n, style: `font-variation-settings:"wght" ${Math.round(200 + v * 6)}` })))
+])));
+
+// Hobi
+DATA.hobi.forEach(h => {
+  const box = el("div", {}, [el("h3", { text: h.judul }), el("p", { text: h.desk })]);
+  box.append(h.embed
+    ? el("div", { class: "embed" }, el("iframe", { src: h.embed, title: "Pemutar " + h.judul, loading: "lazy", allow: "encrypted-media" }))
+    : el("div", { class: "embed", text: "Tempat embed Spotify/YouTube (opsional)" }));
+  $("hobi-list").append(box);
+});
+
+// Kontak & footer
+const ICON = {
+  LinkedIn: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>',
+  GitHub: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>',
+  Discord: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.292a.074.074 0 0 1 .078-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .079.009c.12.099.246.198.373.293a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.06.06 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>',
+  Instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>'
+};
+const short = u => u.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
+[["LinkedIn", K.linkedin], ["GitHub", K.github], ["Discord", K.discord], ["Instagram", K.instagram]].forEach(([n, u]) => {
+  const dc = n === "Discord", hint = u + " · klik untuk salin";
+  const a = dc ? el("button", { class: "sl", type: "button", "aria-label": "Salin username Discord " + u })
+               : el("a", { class: "sl", href: u, target: "_blank", rel: "noopener me", "aria-label": n });
+  const ic = el("span", { class: "ic" }); ic.innerHTML = ICON[n];
+  const sm = el("small", { text: dc ? hint : short(u) });
+  a.append(ic, el("span", { class: "nm" }, [n, sm]), el("span", { class: "ar", text: dc ? "Salin" : "↗", "aria-hidden": "true" }));
+  if (dc) a.addEventListener("click", () => {
+    const say = t => { sm.textContent = t; setTimeout(() => sm.textContent = hint, 1800); };
+    navigator.clipboard ? navigator.clipboard.writeText(u).then(() => say("Tersalin ✓"), () => say(u)) : say(u);
+  });
+  $("kontak-list").append(el("li", {}, a));
+  $("foot-soc").append(dc ? el("span", { text: "Discord: " + u }) : el("a", { href: u, target: "_blank", rel: "noopener me", text: n }));
+});
+$("copy").textContent = `© ${new Date().getFullYear()} ${DATA.nama}. Hak cipta dilindungi.`;
+
+// Nama di hero: ketebalan huruf mengikuti kursor (atau gulir di layar sentuh)
+const h1 = $("h1"), hero = $("beranda");
+const setW = w => h1.style.setProperty("--w", Math.round(w));
+const still = matchMedia("(prefers-reduced-motion:reduce)").matches;
+setW(300);
+if (!still) {
+  if (touch) {
+    addEventListener("scroll", () => setW(200 + Math.min(scrollY / innerHeight, 1) * 600), { passive: true });
+  } else {
+    hero.addEventListener("pointermove", e => {
+      const r = hero.getBoundingClientRect();
+      setW(150 + Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * 700);
+    });
+    hero.addEventListener("pointerleave", () => setW(300));
+  }
+}
+
+// Musik: iframe YouTube baru dimuat saat diklik, hanya satu lagu yang main
+(function () {
+  const root = $("musik"), list = DATA.musik || [];
+  if (!list.length) return;
+  const grid = el("div", { class: "mus-grid", tabindex: "0", role: "group", "aria-label": "Daftar lagu, geser ke samping" });
+  const go = d => grid.scrollBy({ left: d * (grid.firstElementChild.offsetWidth + 20), behavior: "smooth" });
+  const prev = el("button", { type: "button", "aria-label": "Lagu sebelumnya", text: "←" }), next = el("button", { type: "button", "aria-label": "Lagu berikutnya", text: "→" });
+  prev.addEventListener("click", () => go(-1)); next.addEventListener("click", () => go(1));
+  root.append(el("h3", { text: "Lagu favorit" }),
+    el("div", { class: "mus-head" }, [el("p", { class: "mus-note", text: "Geser ke samping, ketuk sampul untuk memutar." }), el("div", { class: "mus-nav" }, [prev, next])]),
+    grid);
+  const ytId = u => (String(u).match(/(?:youtu\.be\/|[?&]v=|embed\/|shorts\/)([\w-]{11})/) || [])[1];
+  const all = [];
+  list.forEach((m, i) => {
+    const id = ytId(m.yt), box = el("div", { class: "cv" });
+    const card = el("div", { class: "trk" }, [box, el("div", { class: "ti" }, [el("span", { class: "no", text: "0" + (i + 1) }), el("div", {}, [el("h4", { text: m.judul }), el("p", { text: m.artis })])])]);
+    const idle = () => {
+      box.replaceChildren(); card.classList.remove("on");
+      if (!id) { box.append(el("div", { class: "cv-ph", text: "Tempel link YouTube di DATA.musik" })); return; }
+      const b = el("button", { class: "cover", type: "button", "aria-label": "Putar " + m.judul });
+      b.append(el("img", { src: "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg", alt: "", loading: "lazy", decoding: "async" }));
+      const pl = el("span", { class: "pl" }); pl.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+      b.append(pl);
+      b.addEventListener("click", () => { all.forEach(c => c.card.classList.contains("on") && c.idle()); play(); });
+      box.append(b);
+    };
+    const play = () => {
+      box.replaceChildren(el("iframe", { src: "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&playsinline=1&rel=0", title: m.judul, allow: "autoplay; encrypted-media; picture-in-picture", allowfullscreen: "" }));
+      card.classList.add("on");
+    };
+    all.push({ card, idle }); idle(); grid.append(card);
+  });
+})();
+
+// Reveal halus + menu aktif
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add("in"); io.unobserve(x.target); } }), { threshold: .1 });
+document.querySelectorAll(".rv").forEach(s => io.observe(s));
+const links = [...document.querySelectorAll("#nav a")];
+const navw = $("navwrap"), pill = $("pill");
+const cur = () => links.find(a => a.classList.contains("on"));
+function place(a) {
+  if (!a) { pill.style.opacity = 0; return; }
+  const r = a.getBoundingClientRect(), n = navw.getBoundingClientRect();
+  pill.style.width = r.width + "px";
+  pill.style.transform = `translateX(${r.left - n.left + navw.scrollLeft}px)`;
+  pill.style.opacity = 1;
+}
+links.forEach(a => { a.addEventListener("mouseenter", () => place(a)); a.addEventListener("focus", () => place(a)); });
+$("nav").addEventListener("mouseleave", () => place(cur()));
+addEventListener("resize", () => place(cur()));
+const spy = new IntersectionObserver(es => es.forEach(x => {
+  if (!x.isIntersecting) return;
+  links.forEach(a => a.classList.toggle("on", a.hash === "#" + x.target.id));
+  const a = cur(); place(a);
+  if (a) navw.scrollTo({ left: a.offsetLeft - (navw.clientWidth - a.offsetWidth) / 2, behavior: "smooth" });
+}), { rootMargin: "-40% 0px -55% 0px" });
+document.querySelectorAll("main section").forEach(s => spy.observe(s));
+
+// Navbar: indikator progres gulir + sembunyi saat gulir turun, muncul lagi saat naik
+const topbar = $("top"), bar = document.querySelector(".bar");
+let lastY = 0;
+addEventListener("scroll", () => {
+  const y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
+  bar.style.setProperty("--p", max > 0 ? y / max : 0);
+  topbar.classList.toggle("hide", y > lastY && y > 500 && !topbar.contains(document.activeElement));
+  lastY = y;
+}, { passive: true });
+
+// Seni hero: jeda animasi saat tidak terlihat (hemat baterai/CPU)
+new IntersectionObserver(es => es.forEach(x => $("art").classList.toggle("off", !x.isIntersecting))).observe($("beranda"));
+</script>
+</body>
+</html>
