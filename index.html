@@ -22,7 +22,7 @@
 <meta name="theme-color" content="#F8F9FB">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Instrument+Sans:wght@400..600&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Instrument+Sans:wght@400..600&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -51,7 +51,7 @@
   --pad:clamp(1.25rem,5vw,4rem);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem;scrollbar-gutter:stable}
 body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.7 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration-color:var(--line);text-underline-offset:.22em;transition:color .2s,text-decoration-color .2s}
 a:hover{color:var(--accent);text-decoration-color:var(--accent)}
@@ -119,12 +119,31 @@ html.lock .art .L,.art.off .L{animation-play-state:paused}
 @media(prefers-reduced-motion:reduce){.art .L{opacity:1;animation:none}}
 /* hero */
 #beranda{min-height:100vh;display:flex;align-items:center;padding:7rem 0 4rem;background:radial-gradient(42% 48% at 80% 22%,#fff 0%,rgba(255,255,255,0) 72%),radial-gradient(38% 45% at 8% 95%,rgba(140,150,162,.32),transparent 70%),linear-gradient(180deg,#F8F9FB,#EEF0F3)}
-h1{font-size:clamp(4.2rem,17vw,13.5rem);letter-spacing:-.035em;line-height:.88;font-variation-settings:"wght" var(--w,300),"opsz" 144;transition:font-variation-settings .18s ease-out;margin-left:-.04em}
-h1 span{display:block;padding:0 .12em .08em 0;background:linear-gradient(180deg,#12161B 15%,#4A5560 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-h1 span+span{font-style:italic;background-image:linear-gradient(180deg,#5A6570 10%,#98A1AB 100%);padding-left:.55em}
+h1{font-family:'Playfair Display',var(--serif);font-weight:600;margin-left:-.03em}
+.h-line{display:block}
+.h-first{font-size:clamp(3.6rem,11vw,9.5rem);line-height:.94;letter-spacing:-.03em;color:#1D252C}
+.h-last{margin-top:.04em;padding-left:14%;font-size:clamp(3.4rem,10.5vw,9.1rem);line-height:.98;font-style:italic;letter-spacing:-.025em;color:#6E7883}
+.h-clip{display:inline-block;vertical-align:bottom;padding:.14em .1em .2em;margin:-.14em -.1em -.2em}
+.h-ch{display:inline-block;will-change:transform,opacity,filter;transition:transform .18s cubic-bezier(.19,1,.22,1);animation:heroCharIn var(--dur,.82s) cubic-bezier(.19,1,.22,1) var(--del,0s) both}
+.h-first .h-clip:hover .h-ch{transform:translateY(-5px)}
+.h-last .h-clip:hover .h-ch{transform:translate3d(2px,-5px,0)}
+@keyframes heroCharIn{from{opacity:0;filter:blur(var(--bl,8px));transform:translate3d(var(--tx,0px),var(--ty,22px),0) scale(var(--sc,1))}to{opacity:1;filter:blur(0);transform:translate3d(0,0,0) scale(1)}}
 .hero-meta{display:grid;grid-template-columns:1fr auto;gap:1.5rem 3rem;align-items:end;margin-top:3rem}
-.role{color:var(--mute);font-size:1rem}
-.tagline{font-family:var(--serif);font-size:clamp(1.4rem,2.6vw,2rem);font-weight:300;line-height:1.3;margin-top:.4rem;max-width:24ch}
+.role{display:inline-flex;align-items:center;gap:.625rem;color:#525D67;font-size:.875rem;font-weight:500}
+.role-a{display:inline-block;animation:roleClip .65s cubic-bezier(.19,1,.22,1) .36s both}
+.role-b{display:inline-block;animation:roleSlideClip .7s cubic-bezier(.19,1,.22,1) .48s both}
+.role-bar{display:inline-block;width:1.5px;height:.875rem;background:#9AA3AC;transform-origin:bottom;animation:roleBarScale .38s cubic-bezier(.19,1,.22,1) .44s both,roleBarColor .8s ease .68s both}
+@keyframes roleClip{from{opacity:0;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0 0% 0 0)}}
+@keyframes roleSlideClip{from{opacity:0;transform:translateX(-10px);clip-path:inset(0 100% 0 0)}to{opacity:1;transform:translateX(0);clip-path:inset(0 0% 0 0)}}
+@keyframes roleBarScale{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes roleBarColor{from{background:#E0765E}to{background:#9AA3AC}}
+.tagline{font-family:'Playfair Display',var(--serif);font-size:clamp(1.35rem,2.4vw,2rem);font-weight:600;line-height:1.35;margin-top:.875rem;color:#222B32;max-width:none}
+.tl-wrap{display:block;overflow:hidden;padding:.06em 0 .12em;margin:-.06em 0 -.12em}
+.tl-in{display:block;animation:tagSlide .75s cubic-bezier(.19,1,.22,1) var(--td,.56s) both}
+.tl-sub{color:#48525C}
+@keyframes tagSlide{from{opacity:0;transform:translateY(115%)}to{opacity:1;transform:translateY(0)}}
+html.hero-wait .h-ch,html.hero-wait .role-a,html.hero-wait .role-b,html.hero-wait .role-bar,html.hero-wait .tl-in{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.h-ch,.role-a,.role-b,.role-bar,.tl-in{animation:none!important;opacity:1!important;filter:none!important;clip-path:none!important;transform:none!important}}
 .cta{display:flex;flex-wrap:wrap;gap:.9rem}
 .btn{display:inline-block;padding:.8rem 1.5rem;border:1px solid var(--ink);border-radius:999px;text-decoration:none;font-weight:500;font-size:.96rem;cursor:pointer;background:none;color:var(--ink);font-family:inherit;transition:background .25s,color .25s,border-color .25s}
 .btn:hover{background:var(--ink);color:var(--on)}
@@ -282,8 +301,8 @@ img,svg,iframe{max-width:100%}
   #navwrap{max-width:calc(100vw - 4.2rem)}
   #nav a{padding:.4rem .65rem;font-size:.8rem}
   .prog{left:1rem;right:1rem}
-  h1{font-size:clamp(3.4rem,17vw,5rem)}
-  h1 span+span{padding-left:.3em}
+  .h-first{font-size:clamp(3.4rem,17vw,5rem)}
+  .h-last{font-size:clamp(3.2rem,15.5vw,4.7rem);padding-left:10%}
   .hero-meta{margin-top:1.75rem;gap:1.25rem}
   .cta .btn{flex:1;text-align:center;padding:.75rem 1rem}
   .lead{font-size:1.45rem}
@@ -372,7 +391,7 @@ main{--ink:#12161B;--accent:#3A4651}
 #intro-enter:hover{color:var(--ink);background:color-mix(in srgb,var(--ink) 12%,transparent);border-color:color-mix(in srgb,var(--ink) 65%,transparent);transform:translateY(-1px)}
 #intro-enter span{transition:transform .25s}#intro-enter:hover span{transform:translateX(3px)}
 #intro .ui{display:none!important}
-#intro.leaving{pointer-events:none;animation:ascii-pond-fade .85s ease forwards}
+#intro.leaving{pointer-events:none;animation:ascii-pond-fade .55s ease forwards}
 @keyframes ascii-pond-fade{to{opacity:0;visibility:hidden}}
 html.lock{overflow:hidden}
 @media(max-width:720px){#intro .intro{padding:12px}#intro-enter{font-size:.68rem;letter-spacing:.12em;padding:.4rem .8rem}}
@@ -388,7 +407,7 @@ html.lock{overflow:hidden}
       <canvas class="wordmark" id="wordmark" aria-hidden="true"></canvas>
       <canvas class="wordmark-tag" id="wordmark-tag" aria-hidden="true" hidden></canvas>
       <p class="intro-line" id="intro-date"></p>
-      <button id="intro-enter" type="button">Click Me <span aria-hidden="true">→</span></button>
+      <button id="intro-enter" type="button">Lanjut ke Portofolio <span aria-hidden="true">→</span></button>
     </div>
   </div>
   <canvas id="snap" aria-hidden="true"></canvas>
@@ -401,13 +420,14 @@ html.lock{overflow:hidden}
 (function(){
   var intro=document.getElementById('intro'), root=document.documentElement, button=document.getElementById('intro-enter');
   if(!intro||!button)return;
-  root.classList.add('lock');
+  root.classList.add('lock','hero-wait');
   var done=false;
   function onKey(e){if(e.key==='Escape'||e.key==='Enter'){e.preventDefault();enter();}}
   function enter(){
     if(done)return;
     done=true;
     window.removeEventListener('keydown',onKey);
+    root.classList.remove('hero-wait');
     intro.classList.add('leaving');
     window.setTimeout(function(){
       if(window.AsciiKoi&&window.AsciiKoi.pond&&window.AsciiKoi.pond.pause){
@@ -416,7 +436,7 @@ html.lock{overflow:hidden}
       root.classList.remove('lock');
       root.removeAttribute('data-theme');
       intro.remove();
-    },880);
+    },580);
   }
   button.addEventListener('click',enter);
   window.addEventListener('keydown',onKey);
@@ -1208,11 +1228,40 @@ document.documentElement.classList.add("js");
 
 // Beranda
 $("brand").textContent = DATA.nama.split(" ").map(w => w[0]).join("").slice(0, 2).toUpperCase();
-$("h1").append(el("span", { text: DATA.namaDepan }), el("span", { text: DATA.namaBelakang }));
-$("role").textContent = DATA.peran;
-$("tagline").textContent = DATA.tagline;
+(function () {
+  const h1 = $("h1");
+  h1.setAttribute("aria-label", DATA.nama);
+  const makeLine = (text, cls, cfg) => {
+    const line = el("span", { class: "h-line " + cls, "aria-hidden": "true" });
+    const chars = Array.from(text), center = (chars.length - 1) / 2;
+    chars.forEach((ch, i) => {
+      const inner = el("span", { class: "h-ch", text: ch === " " ? "\u00A0" : ch });
+      inner.style.setProperty("--tx", ((i - center) * cfg.spread + cfg.shift) + "px");
+      inner.style.setProperty("--ty", cfg.ty + "px");
+      inner.style.setProperty("--bl", cfg.blur + "px");
+      inner.style.setProperty("--sc", cfg.scale);
+      inner.style.setProperty("--dur", cfg.dur + "s");
+      inner.style.setProperty("--del", (cfg.base + i * cfg.step).toFixed(3) + "s");
+      line.append(el("span", { class: "h-clip" }, inner));
+    });
+    return line;
+  };
+  h1.append(
+    makeLine(DATA.namaDepan, "h-first", { spread: 18, shift: 0, ty: 24, blur: 8, scale: 1.06, dur: 0.82, base: 0.04, step: 0.045 }),
+    makeLine(DATA.namaBelakang, "h-last", { spread: 14, shift: -18, ty: 20, blur: 9, scale: 1, dur: 0.88, base: 0.16, step: 0.032 })
+  );
+  $("role").append(
+    el("span", { class: "role-a", text: "Student Developer" }),
+    el("span", { class: "role-bar", "aria-hidden": "true" }),
+    el("span", { class: "role-b", text: "Web Development" })
+  );
+  const tl1 = el("span", { class: "tl-in", text: "Blending visual craft with" });
+  const tl2 = el("span", { class: "tl-in tl-sub", text: "precise, memorable web engineering." });
+  tl2.style.setProperty("--td", "0.66s");
+  $("tagline").append(el("span", { class: "tl-wrap" }, tl1), el("span", { class: "tl-wrap" }, tl2));
+})();
 const touch = matchMedia("(hover:none)").matches;
-$("hint").textContent = touch ? "Portofolio" : "Portofolio.";
+$("hint").textContent = touch ? "unlike me." : "unlike me.";
 
 // Navigasi
 [["tentang","Tentang"],["pengalaman","Pengalaman"],["proyek","Proyek"],["keahlian","Keahlian"],["hobi","Musik"],["sertifikat","Sertifikat"]]
