@@ -362,62 +362,62 @@ img,svg,iframe{max-width:100%}
   .cert-meta span:nth-child(n+3){display:none}
   .cert-link{padding:.35rem .65rem;font-size:.72rem}
 }
+
+/* ===== ASCII Koi opening screen (only the intro; portfolio styles remain unchanged) ===== */
+@font-face{font-family:"Noto Serif Display";font-weight:700;font-display:swap;src:url("ascii-koi/fonts/noto-serif-display-700.woff2") format("woff2")}
+@font-face{font-family:"Geist Mono";font-weight:100 900;font-display:swap;src:url("ascii-koi/fonts/geist-mono.woff2") format("woff2")}
+html[data-theme="pond"]{--pond:#0e2a32;--ink:#ebe6dc;--accent:#e8784f;--koi-light:#ece6da;--koi-dark:#3a3632;color-scheme:dark}
+html[data-theme="black"]{--pond:#0d1315;--ink:#ebe6dc;--accent:#e8784f;--koi-light:#ece6da;--koi-dark:#3a3632;color-scheme:dark}
+html[data-theme="light"]{--pond:#e9e4da;--ink:#1c1a17;--accent:#9e3214;--koi-light:#f7f2e8;--koi-dark:#2b2723;--title-glow:.3;color-scheme:light}
+#intro.koi-intro{position:fixed;inset:0;z-index:1000;overflow:hidden;background:var(--pond);color:var(--ink);font-family:"Geist Mono",ui-monospace,monospace;user-select:none;-webkit-user-select:none;touch-action:none;cursor:pointer;isolation:isolate}
+#intro #pond,#intro #snap{position:absolute;inset:0;width:100%;height:100%;display:block}
+#intro .intro{position:absolute;inset:0;z-index:2;display:grid;place-content:center;justify-items:center;pointer-events:none;padding:24px}
+#intro .intro-box{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;gap:8px;width:min(94vw,900px);text-align:center}
+#intro .wordmark,#intro .wordmark-tag{display:block;max-width:100%;height:auto}
+#intro .mark-glow{position:absolute;z-index:-1;pointer-events:none;filter:blur(var(--blur,14px))}
+#intro .intro-line{margin:10px 0 0;font-size:12px;line-height:18px;letter-spacing:.2em;text-transform:uppercase;color:color-mix(in srgb,var(--ink) 80%,transparent);opacity:0}
+#intro .intro-box.go .intro-line{opacity:1;animation:ascii-intro-line 900ms cubic-bezier(.22,1,.36,1) 500ms backwards}
+@keyframes ascii-intro-line{from{opacity:0;transform:translateY(10px);filter:blur(6px)}}
+#intro .intro-welcome{margin-top:clamp(1rem,3vh,2rem);color:color-mix(in srgb,var(--ink) 76%,transparent);font:500 .72rem/1.5 "Geist Mono",monospace;letter-spacing:.22em;text-transform:uppercase}
+#intro-enter{pointer-events:auto;margin-top:.9rem;display:inline-flex;align-items:center;gap:.8rem;padding:.85rem 1.35rem;border:1px solid color-mix(in srgb,var(--ink) 42%,transparent);border-radius:999px;background:color-mix(in srgb,var(--pond) 62%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--ink);font:500 .82rem "Geist Mono",monospace;letter-spacing:.04em;cursor:pointer;transition:background .25s,transform .25s,border-color .25s}
+#intro-enter:hover{background:color-mix(in srgb,var(--ink) 13%,transparent);border-color:var(--ink);transform:translateY(-2px)}
+#intro-enter span{transition:transform .25s}#intro-enter:hover span{transform:translateX(4px)}
+#intro .ui{display:none!important}
+#intro.leaving{pointer-events:none;animation:ascii-pond-fade .85s ease forwards}
+@keyframes ascii-pond-fade{to{opacity:0;visibility:hidden}}
+html.lock{overflow:hidden}
+@media(max-width:720px){#intro .intro{padding:12px}#intro .intro-welcome{font-size:.62rem;letter-spacing:.14em}#intro-enter{font-size:.75rem;padding:.8rem 1.15rem}}
+@media(prefers-reduced-motion:reduce){#intro .intro-line{opacity:1}#intro .intro-box.go .intro-line{animation:none}}
 </style>
 </head>
 <body>
-<div id="intro" aria-hidden="true">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" focusable="false">
-  <defs>
-    <radialGradient id="snow-halo" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFFAFA" stop-opacity="0.28"/>
-      <stop offset="40%" stop-color="#E2EEFF" stop-opacity="0.126"/>
-      <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFAFA" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFFAFA" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#FFFAFA" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="radiant-glow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="42" result="blurWide"/>
-      <feFlood flood-color="#DCEAFF" flood-opacity="0.45" result="tintWide"/>
-      <feComposite in="tintWide" in2="blurWide" operator="in" result="glowWide"/>
-      <feGaussianBlur in="SourceAlpha" stdDeviation="18" result="blurMid"/>
-      <feFlood flood-color="#FFFAFA" flood-opacity="0.72" result="tintMid"/>
-      <feComposite in="tintMid" in2="blurMid" operator="in" result="glowMid"/>
-      <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="blurTight"/>
-      <feFlood flood-color="#FFFFFF" flood-opacity="0.92" result="tintTight"/>
-      <feComposite in="tintTight" in2="blurTight" operator="in" result="glowTight"/>
-      <feMerge><feMergeNode in="glowWide"/><feMergeNode in="glowMid"/><feMergeNode in="glowTight"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-  <rect width="800" height="500" fill="#050505"/>
-  <ellipse class="rb-halo" cx="400" cy="240" rx="230" ry="170" fill="url(#snow-halo)"/>
-  <g filter="url(#radiant-glow)">
-    <text class="rb rb-r" x="406" y="302" text-anchor="end">R</text>
-    <text class="rb rb-b" x="398" y="302" text-anchor="start">B</text>
-  </g>
-  <rect class="rb-line" x="300" y="338" width="200" height="1.2" fill="url(#line-grad)"/>
-</svg>
+<div id="intro" class="koi-intro" role="dialog" aria-label="Halaman pembuka portofolio Rafi Badillah">
+  <canvas id="pond" aria-hidden="true"></canvas>
+  <div class="intro">
+    <div class="intro-box" id="intro-box">
+      <h1 class="sr" id="sr-title">Rafi Badillah</h1>
+      <canvas class="wordmark" id="wordmark" aria-hidden="true"></canvas>
+      <canvas class="wordmark-tag" id="wordmark-tag" aria-hidden="true"></canvas>
+      <p class="intro-line" id="intro-date"></p>
+      <p class="intro-welcome">WELCOME TO MY PORTFOLIO</p>
+      <button id="intro-enter" type="button">Jelajahi Portofolio <span aria-hidden="true">↗</span></button>
+    </div>
+  </div>
+  <canvas id="snap" aria-hidden="true"></canvas>
+  <div class="ui" id="ui" hidden></div>
 </div>
+<script src="ascii-koi/pond.js"></script>
+<script src="ascii-koi/app.js"></script>
 <script>
-/* Intro tampil sekali per sesi (tab). Ubah ke localStorage jika ingin sekali saja selamanya. Klik / Esc / Enter untuk lewati. */
-(function () {
-  var i = document.getElementById("intro"), h = document.documentElement;
-  try {
-    if (matchMedia("(prefers-reduced-motion:reduce)").matches || sessionStorage.getItem("rb-intro")) { i.remove(); return; }
-    sessionStorage.setItem("rb-intro", "1");
-  } catch (e) {}
-  h.classList.add("lock");
-  var done = false;
-  function end(fast) {
-    if (done) return; done = true;
-    if (fast) { i.style.animation = "introOut .3s ease forwards"; setTimeout(clean, 320); } else clean();
-  }
-  function clean() { h.classList.remove("lock"); i.remove(); }
-  i.addEventListener("click", function () { end(true); });
-  addEventListener("keydown", function (e) { if (e.key === "Escape" || e.key === "Enter") end(true); });
-  setTimeout(function () { end(false); }, 5400);
+/* Opening screen controls only. The portfolio below is not modified. */
+(function(){
+  var intro=document.getElementById('intro'), root=document.documentElement, button=document.getElementById('intro-enter');
+  if(!intro||!button)return;
+  root.classList.add('lock');
+  var done=false;
+  function enter(){if(done)return;done=true;intro.classList.add('leaving');window.setTimeout(function(){root.classList.remove('lock');intro.remove();},880);}
+  button.addEventListener('click',enter);
+  window.addEventListener('keydown',function(e){if(e.key==='Escape'||e.key==='Enter'){e.preventDefault();enter();}});
 })();
 </script>
 <a class="skip" href="#konten">Lewati ke konten</a>
