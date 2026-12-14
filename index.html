@@ -109,7 +109,12 @@ header.top.hide .bar{transform:translateY(-160%)}
 .prog b{display:block;height:100%;background:#fff;box-shadow:0 0 10px #fff;transform-origin:left;transform:scaleX(var(--p,0))}
 /* zona warna */
 .z-d,footer{--bg:#0D1014;--panel:rgba(255,255,255,.05);--wash:rgba(255,255,255,.07);--ink:#EEF1F4;--mute:#A4ADB7;--line:rgba(255,255,255,.14);--accent:#CFE3F1;--on:#0B0E12;color:var(--ink)}
-#tentang{background:linear-gradient(180deg,#EEF0F3,#E0E4E8)}
+#tentang{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(180deg,#EEF0F3,#E0E4E8)}
+#tentang .about-ascii{position:absolute;inset:0;z-index:0;display:block;width:100%;height:100%;pointer-events:none;opacity:.96}
+#tentang::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(238,240,243,.02) 0%,rgba(238,240,243,.12) 30%,rgba(238,240,243,.28) 58%,rgba(224,228,232,.12) 100%)}
+#tentang .about-wrap{position:relative;z-index:2}
+@media(max-width:860px){#tentang .about-ascii{opacity:.76}#tentang::after{background:linear-gradient(90deg,rgba(238,240,243,.12),rgba(238,240,243,.28) 55%,rgba(224,228,232,.2))}}
+@media(prefers-reduced-motion:reduce){#tentang .about-ascii{opacity:.72}}
 #pengalaman{background:linear-gradient(180deg,#E0E4E8,#B8BFC6)}
 #proyek{position:relative;border-top:0;background:radial-gradient(55% 28% at 50% 0%,rgba(255,255,255,.17),transparent 70%),linear-gradient(180deg,#2B3139,#161A1F)}
 #proyek::before{content:"";position:absolute;left:8%;right:8%;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.9),transparent);box-shadow:0 0 36px 10px rgba(255,255,255,.22)}
@@ -665,7 +670,7 @@ html.lock{overflow:hidden}
     </div>
   </section>
 
-  <section id="tentang" class="s rv" aria-labelledby="t-tentang"><div class="w sg">
+  <section id="tentang" class="s rv" aria-labelledby="t-tentang"><canvas id="about-ascii" class="about-ascii" aria-hidden="true"></canvas><div class="w sg about-wrap">
     <h2 id="t-tentang">Tentang</h2>
     <div><div id="about"></div><div class="fact" id="fact"></div></div>
   </div></section>
@@ -1458,5 +1463,6 @@ new IntersectionObserver(es => es.forEach(x => $("art").classList.toggle("off", 
 function f(){if(mq.matches){svg.setAttribute('viewBox','240 128 480 480');svg.setAttribute('width','480');svg.setAttribute('height','480')}else{svg.setAttribute('viewBox','0 0 960 660');svg.setAttribute('width','960');svg.setAttribute('height','660')}}
 f();(mq.addEventListener?mq.addEventListener('change',f):mq.addListener(f))})();
 </script>
+<script src="about-ascii.js" defer></script>
 </body>
 </html>
