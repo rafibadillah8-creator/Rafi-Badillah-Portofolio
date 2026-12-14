@@ -58,14 +58,19 @@
     return 0.03 * (1 - 0.6 * ((-0.04 - u) / 0.28));
   }
   function seed() {
-    const count = w < 640 ? 2 : w < 1000 ? 3 : 4;
+    const count = w < 640 ? 1 : w < 1000 ? 2 : 3;
     butterflies = Array.from({ length: count }, (_, i) => {
       const left = i % 2 === 1;
       return {
         x: left ? rand(-w * 0.08, w * 0.3) : rand(w * 0.68, w * 1.05),
         y: rand(h * 0.08, h * 0.92), vx: rand(7, 16) * (left ? 1 : -1),
+<<<<<<< HEAD
         vy: rand(-3, 3), span: rand(78, 112), depth: rand(0.62, 1),
         alpha: rand(0.27, 0.35), phase: rand(0, Math.PI * 2),
+=======
+        vy: rand(-3, 3), span: rand(138, 184), depth: rand(0.72, 1),
+        alpha: rand(0.42, 0.58), phase: rand(0, Math.PI * 2),
+>>>>>>> 4c6644c1d1bbc2613d78a1ecbfd2cbad2d449612
         flap: rand(1.7, 2.5), sway: rand(0.7, 1.7), seed: rand(0, 90), left
       };
     });
@@ -95,19 +100,23 @@
       }
       const pulse = 0.5 + 0.5 * Math.sin(time * 1.1 + p.phase);
       ctx.font = Math.round(9 + p.depth * 4) + "px ui-monospace, Consolas, monospace";
+<<<<<<< HEAD
       ctx.fillStyle = "rgba(65, 91, 119, " + ((0.11 + pulse * 0.09) * p.depth).toFixed(3) + ")";
+=======
+      ctx.fillStyle = "rgba(65, 91, 119, " + ((0.16 + pulse * 0.16) * p.depth).toFixed(3) + ")";
+>>>>>>> 4c6644c1d1bbc2613d78a1ecbfd2cbad2d449612
       ctx.fillText(p.glyph, p.x, p.y);
     }
   }
   function drawButterfly(b, time) {
     const open = 0.13 + 0.87 * Math.pow(0.5 + 0.5 * Math.cos(b.phase), 0.8);
-    const cw = 8.2, ch = 10.2, cols = Math.ceil(b.span * 1.34 / cw), rows = Math.ceil(b.span * 1.26 / ch);
+    const cw = 10.4, ch = 12.8, cols = Math.ceil(b.span * 1.34 / cw), rows = Math.ceil(b.span * 1.26 / ch);
     ctx.save();
     ctx.translate(b.x, b.y);
     ctx.rotate(Math.sin(time * 0.75 + b.seed) * 0.045 + (b.left ? 0.04 : -0.04));
     ctx.scale(b.depth, b.depth * (0.9 + 0.1 * Math.sin(time * 0.35 + b.seed)));
     ctx.textAlign = "center"; ctx.textBaseline = "middle";
-    ctx.font = "10px ui-monospace, Consolas, monospace";
+    ctx.font = "12px ui-monospace, Consolas, monospace";
     for (let y = 0; y < rows; y++) {
       const dy = (y - (rows - 1) / 2) * ch;
       for (let x = 0; x < cols; x++) {

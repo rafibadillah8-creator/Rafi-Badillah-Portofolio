@@ -111,17 +111,17 @@ header.top.hide .bar{transform:translateY(-160%)}
 .z-d,footer{--bg:#0D1014;--panel:rgba(255,255,255,.05);--wash:rgba(255,255,255,.07);--ink:#EEF1F4;--mute:#A4ADB7;--line:rgba(255,255,255,.14);--accent:#CFE3F1;--on:#0B0E12;color:var(--ink)}
 #tentang{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(180deg,#EEF0F3,#E0E4E8)}
 #tentang .about-ascii-stage{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;perspective:900px}
-#tentang .about-ascii-butterfly{position:absolute;margin:0;color:#526D89;white-space:pre;font:600 clamp(7px,.68vw,12px)/1.2 ui-monospace,Consolas,monospace;letter-spacing:.035em;text-shadow:0 0 20px rgba(82,109,137,.16);opacity:.21;transform-style:preserve-3d;will-change:transform}
-#tentang .about-ascii-butterfly.main{right:4%;top:7%;animation:aboutButterflyFlight 13s ease-in-out infinite}
-#tentang .about-ascii-butterfly.small{left:2%;bottom:6%;font-size:clamp(5px,.48vw,9px);opacity:.13;animation:aboutButterflyFlight 17s ease-in-out -6s infinite reverse}
+#tentang .about-ascii-butterfly{position:absolute;margin:0;color:#345D80;white-space:pre;font:800 clamp(9px,.62vw,12px)/1.12 ui-monospace,Consolas,monospace;letter-spacing:.015em;text-shadow:0 1px 9px rgba(52,93,128,.18);opacity:.72;transform-style:preserve-3d;will-change:transform}
+#tentang .about-ascii-butterfly.main{right:1.2%;top:12%;animation:aboutButterflyFlight 13s ease-in-out infinite}
+#tentang .about-ascii-butterfly.small{left:1.4%;bottom:6%;font-size:clamp(8px,.52vw,10px);opacity:.48;animation:aboutButterflyFlight 17s ease-in-out -6s infinite reverse}
 @keyframes aboutButterflyFlight{0%,100%{transform:translate3d(0,0,0) rotateY(-17deg) rotateZ(-2deg) scale(.96)}25%{transform:translate3d(-12px,8px,0) rotateY(13deg) rotateZ(1deg) scale(1)}50%{transform:translate3d(-22px,0,0) rotateY(24deg) rotateZ(2deg) scale(.98)}75%{transform:translate3d(-10px,-8px,0) rotateY(-8deg) rotateZ(-1deg) scale(1.02)}}
-#tentang .about-ascii-particles{position:absolute;inset:0;color:#617D9A;font:500 13px ui-monospace,Consolas,monospace}
-#tentang .about-ascii-particles span{position:absolute;opacity:.18;animation:aboutParticleDrift var(--dur,9s) ease-in-out var(--delay,0s) infinite alternate}
+#tentang .about-ascii-particles{position:absolute;inset:0;color:#496987;font:600 14px ui-monospace,Consolas,monospace}
+#tentang .about-ascii-particles span{position:absolute;opacity:.34;animation:aboutParticleDrift var(--dur,9s) ease-in-out var(--delay,0s) infinite alternate}
 @keyframes aboutParticleDrift{from{transform:translate3d(0,8px,0);opacity:.09}to{transform:translate3d(10px,-12px,0);opacity:.3}}
 #tentang .about-ascii{position:absolute;inset:0;z-index:1;display:block;width:100%;height:100%;pointer-events:none;opacity:.94}
 #tentang::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,rgba(238,240,243,.02) 0%,rgba(238,240,243,.1) 30%,rgba(238,240,243,.24) 58%,rgba(224,228,232,.1) 100%)}
 #tentang .about-wrap{position:relative;z-index:3}
-@media(max-width:860px){#tentang .about-ascii-butterfly.main{right:-15%;top:2%;opacity:.13}#tentang .about-ascii-butterfly.small{left:-10%;bottom:2%}#tentang .about-ascii{opacity:.78}#tentang::after{background:linear-gradient(90deg,rgba(238,240,243,.12),rgba(238,240,243,.26) 55%,rgba(224,228,232,.18))}}
+@media(max-width:860px){#tentang .about-ascii-butterfly.main{right:-12%;top:5%;font-size:clamp(8px,1.25vw,12px);opacity:.42}#tentang .about-ascii-butterfly.small{left:-7%;bottom:2%;opacity:.32}#tentang .about-ascii{opacity:.82}#tentang::after{background:linear-gradient(90deg,rgba(238,240,243,.1),rgba(238,240,243,.18) 55%,rgba(224,228,232,.1))}}
 @media(prefers-reduced-motion:reduce){#tentang .about-ascii-butterfly,#tentang .about-ascii-particles span{animation:none!important}#tentang .about-ascii{opacity:.75}}
 #pengalaman{background:linear-gradient(180deg,#E0E4E8,#B8BFC6)}
 #proyek{position:relative;border-top:0;background:radial-gradient(55% 28% at 50% 0%,rgba(255,255,255,.17),transparent 70%),linear-gradient(180deg,#2B3139,#161A1F)}
@@ -679,22 +679,28 @@ html.lock{overflow:hidden}
   </section>
 
   <section id="tentang" class="s rv" aria-labelledby="t-tentang"><div class="about-ascii-stage" aria-hidden="true">
-  <pre class="about-ascii-butterfly main">          .---.        .---.
-       .-'     `-.  .-'     `-.
-      /   .---.   \/   .---.   \
-     /   /     \   |   /     \   \
-    |   |       |  |  |       |   |
-     \   \     /   |   \     /   /
-      `-. `---' .- | -. `---' .-'
-         `-.__.-'  |  `-.__.-'
-                  \|/
-                  / \
-                 /   \</pre>
-  <pre class="about-ascii-butterfly small">      .==-.       .-==.
-   .-'    `-.   .-'    `-.
-  /  .--.   \\ /   .--.  \
-  \  `--'    |    `--'  /
-   `-.__.---' `---.__.-'</pre>
+  <pre class="about-ascii-butterfly main">             .-==-.       .-==-.
+          .-+%%%%%%+-. .-+%%%%%%+-.
+        .+%%%%%%%%%%%*+*%%%%%%%%%%%+.
+       *%%%%%%%%%%%%%%%%%%%%%%%%%%%%%*
+      +%%%%%%%%%%##%%%%%%%##%%%%%%%%%%+
+      *%%%%%%%%%#..#%%%%%#..#%%%%%%%%%*
+       +%%%%%%%%+--+%%%%%+--+%%%%%%%%+
+        '*%%%%%%*'   |   '*%%%%%%*'
+           '-+-.     |     .-+-'
+              \      |      /
+               \     |     /
+                `----|----`
+                     |</pre>
+  <pre class="about-ascii-butterfly small">       .-**-.     .-**-.
+     .*####*-.   .-*####*.
+    +#########*+*#########+
+     *###################*
+       +################+
+          '*########*'
+             \  |  /
+              \ | /
+               \|/</pre>
   <div class="about-ascii-particles">
     <span style="left:8%;top:18%;--delay:-2s">·</span><span style="left:23%;top:72%;--delay:-5s">+</span><span style="left:39%;top:12%;--delay:-4s">*</span><span style="left:52%;top:84%;--delay:-1s">.</span><span style="left:68%;top:18%;--delay:-6s">o</span><span style="left:83%;top:66%;--delay:-3s">·</span><span style="left:94%;top:32%;--delay:-7s">+</span><span style="left:14%;top:90%;--delay:-8s">:</span><span style="left:74%;top:90%;--delay:-5s">*</span><span style="left:46%;top:42%;--delay:-2s">·</span><span style="left:31%;top:38%;--delay:-6s">o</span><span style="left:59%;top:56%;--delay:-3s">.</span>
   </div>
