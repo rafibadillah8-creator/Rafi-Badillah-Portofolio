@@ -65,7 +65,7 @@
         x: left ? rand(-w * 0.08, w * 0.3) : rand(w * 0.68, w * 1.05),
         y: rand(h * 0.08, h * 0.92), vx: rand(7, 16) * (left ? 1 : -1),
         vy: rand(-3, 3), span: rand(78, 112), depth: rand(0.62, 1),
-        alpha: rand(0.17, 0.25), phase: rand(0, Math.PI * 2),
+        alpha: rand(0.27, 0.35), phase: rand(0, Math.PI * 2),
         flap: rand(1.7, 2.5), sway: rand(0.7, 1.7), seed: rand(0, 90), left
       };
     });
@@ -95,7 +95,7 @@
       }
       const pulse = 0.5 + 0.5 * Math.sin(time * 1.1 + p.phase);
       ctx.font = Math.round(9 + p.depth * 4) + "px ui-monospace, Consolas, monospace";
-      ctx.fillStyle = "rgba(65, 91, 119, " + ((0.08 + pulse * 0.08) * p.depth).toFixed(3) + ")";
+      ctx.fillStyle = "rgba(65, 91, 119, " + ((0.11 + pulse * 0.09) * p.depth).toFixed(3) + ")";
       ctx.fillText(p.glyph, p.x, p.y);
     }
   }
